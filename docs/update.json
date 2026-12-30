@@ -1,7 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "0.9-beta",
-  "notes": "First beta. Chats, nudges, files, voice clips, pictures, groups and history, with the look of MSN China 7.1 and ten features from Messenger Plus!. Saved passwords are now encrypted on Android 4.3 and newer.",
-  "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9-beta/mariposa-0.9-beta.apk",
-  "sha256": "b012f6ee4427f3c8c5164f77eba2f5a1cb8abe3a3da71df18642ebf5b4687659"
+  "versionCode": 4,
+  "versionName": "0.9.1-beta",
+  "notes": "There are now two packages: one for Android 5 and newer, which installs normally on Android 14 and later, and one for Android 2.3 to 4.4. The application asks for camera, microphone, storage and notifications when it needs them.",
+  "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9.1-beta/mariposa-0.9.1-beta-android-2.3-to-4.4.apk",
+  "sha256": "901d6dcde08b2c5a4b37a87257f54a8233c1bd8db3bd08e455b7d35334eb7130",
+  "modern": {
+    "minSdk": 21,
+    "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9.1-beta/mariposa-0.9.1-beta-android-5-and-newer.apk",
+    "sha256": "159438531e52c4fef252f494e84c36eebb9ab3da7e6a7103d3584e1f0e6edfb0"
+  }
 }
