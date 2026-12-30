@@ -12,6 +12,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.compat.Permissions;
 import github.redsonbr140.msnmessenger.ui.chat.ChatFiles;
 import github.redsonbr140.msnmessenger.ui.chat.Work;
 import github.redsonbr140.msnmessenger.ui.view.MsnDialog;
@@ -38,14 +39,16 @@ public class FileBrowserActivity extends BaseActivity {
         list.setAdapter(files);
         list.setOnItemClickListener((parent, view, i, id) -> ChatFiles.open(this, files.found.get(i).getPath()));
         list.setOnItemLongClickListener((parent, view, i, id) -> { confirmDelete(files.found.get(i)); return true; });
-        reload();
+        ask(Permissions.STORAGE, this::reload);
     }
 
     private void reload() {
         Work.run(() -> {
             List<File> out = new ArrayList<File>();
-            File[] all = ChatFiles.receivedDir().listFiles();
-            if (all != null) for (File f : all) if (f.isFile()) out.add(f);
+            for (File folder : ChatFiles.folders()) {
+                File[] all = folder.listFiles();
+                if (all != null) for (File f : all) if (f.isFile()) out.add(f);
+            }
             return out;
         }, out -> {
             files.found = out;

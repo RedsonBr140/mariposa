@@ -1,7 +1,7 @@
 # Mariposa: how it is built
 
 A new client for CrossTalk (crosstalk.im), speaking MSNP15, with the interface of MSN China 7.1 for Android.
-Package `github.redsonbr140.msnmessenger`, minSdk 9 (2.3), targetSdk 18 (4.3), expected to run on current Android too.
+Package `github.redsonbr140.msnmessenger`, minSdk 9 (2.3), targetSdk 18 (4.3); the package for newer Android has minSdk 21 (5.0) and targetSdk 28 (9).
 
 ## Layers
 - `core/`   shared models and the `MsnClient` / `MsnListener` interfaces. Plain Java.
@@ -25,7 +25,7 @@ Package `github.redsonbr140.msnmessenger`, minSdk 9 (2.3), targetSdk 18 (4.3), e
 7. No third-party libraries, except the shrunk part of Bouncy Castle in `lib/tls.jar` (see below).
 
 ## Building
-`OUT=build ./build.sh` makes `build/messenger.apk`; `./build.sh check` only compiles. When several people build at once,
+`OUT=build ./build.sh` makes `build/messenger-old.apk` and `build/messenger-new.apk`; `./build.sh check` only compiles. When several people build at once,
 each uses their own `OUT=build-<name>`.
 
 ## Shared entry points
@@ -60,8 +60,16 @@ each uses their own `OUT=build-<name>`.
 - `./test.sh device https://...`: the phone's own cryptography, XML and TLS, on the connected phone.
 - `DEMO=1 OUT=build-demo ./build.sh`: made-up contacts instead of the protocol, to look at the screens.
 
-Android 14 and later refuse to install an app that targets Android 4.3, except with
-`adb install --bypass-low-target-sdk-block messenger.apk`.
+## The two packages
+
+Both come from the same code and have the same name, key and version, so one can replace the other; only going from the new one back to the old one
+means uninstalling first. Android 14 and later refuse what targets Android 4.3, hence the new one. It targets Android 9: that is accepted everywhere,
+while files stay where they were and notifications need no extra question. What follows from it, without effect in the old one:
+
+- Camera, microphone and storage are asked for when needed: `BaseActivity.ask(permission, then)`, which carries on whatever the answer was. It
+  does not work for screens inside MainActivity. Without storage, chat files go to the application's own folder (`ChatFiles`).
+- Files are handed to other applications through `ChatFileProvider` and `UpdateProvider`, never as paths.
+- It has no Bouncy Castle: `Tls` uses it below Android 5.0 only.
 
 Do not probe CrossTalk's servers in bursts: their HTTPS stopped answering this network for up to an hour after that on 2026-12-30.
 
@@ -89,8 +97,10 @@ Everything is still there, but shown only when `weibo.app_key` is set.
 
 ## Releases and updates
 
-`update.url` is `docs/update.json`, served by GitHub Pages or, if that does not answer, straight from the repository; the package is a file of the GitHub release. To publish: raise `versionCode` and
-`versionName` in the manifest, commit, and run `./release.sh "What is new"`. Android itself refuses a package signed with another key, so
+`update.url` is `docs/update.json`, served by GitHub Pages or, if that does not answer, straight from the repository; the packages are files of the GitHub release. Its first package is for old
+phones, "modern" the one for Android 5.0 and newer. To publish: raise `versionCode` and `versionName` in the manifest, commit, and run
+`./release.sh "What is new"`. That only makes a tag; the workflow `release.yml` tests, builds, signs and publishes (`publish.sh`). It has the key as
+secrets, set once by `./ci-secrets.sh`. Android itself refuses a package signed with another key, so
 `keystore/` must never be lost, and never be published.
 
 ## Messenger Plus! formatting

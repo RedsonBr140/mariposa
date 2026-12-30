@@ -24,6 +24,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.compat.Permissions;
 import github.redsonbr140.msnmessenger.app.AppLock;
 import github.redsonbr140.msnmessenger.app.ContactNames;
 import github.redsonbr140.msnmessenger.app.Conversation;
@@ -537,7 +538,7 @@ public class ConversationActivity extends BaseActivity implements MessageAdapter
     @Override public boolean onOptionsItemSelected(MenuItem item) {
         switch (item.getItemId()) {
             case MENU_RECORD:
-                if (ChatFiles.checkSpace(this)) recorder = new VoiceRecorder(this, clip -> sendFile(clip.getPath(), true));
+                if (ChatFiles.checkSpace(this)) ask(Permissions.MICROPHONE, () -> recorder = new VoiceRecorder(this, clip -> sendFile(clip.getPath(), true)));
                 return true;
             case MENU_NUDGE: sendNudge(); return true;
             case MENU_QUICK: quickTexts(); return true;
@@ -568,10 +569,10 @@ public class ConversationActivity extends BaseActivity implements MessageAdapter
 
     @Override public void accept(FileMessage m) {
         if (!ChatFiles.checkCard(this)) return;
-        FileTransfers.accept(m, ok -> {
+        ask(Permissions.STORAGE, () -> FileTransfers.accept(m, ok -> {
             if (!ok) Toast.makeText(this, R.string.chat_save_failed, Toast.LENGTH_LONG).show();
             refresh();
-        });
+        }));
     }
 
     /** Links in messages start activities through here; on a phone without a browser that must not be fatal. */

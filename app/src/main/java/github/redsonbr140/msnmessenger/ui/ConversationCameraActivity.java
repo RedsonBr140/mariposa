@@ -13,6 +13,7 @@ import android.view.View;
 import android.widget.Toast;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.compat.Permissions;
 import github.redsonbr140.msnmessenger.ui.chat.ChatFiles;
 import github.redsonbr140.msnmessenger.ui.chat.Images;
 import github.redsonbr140.msnmessenger.ui.chat.Work;
@@ -35,6 +36,8 @@ public class ConversationCameraActivity extends BaseActivity implements SurfaceH
     private Camera camera;
     private final Camera.CameraInfo info = new Camera.CameraInfo();
     private boolean surfaceReady, resumed, reviewing, previewing, closing;
+    /** Whether the user has decided about the camera, now or earlier. */
+    private boolean answered;
     /** Degrees clockwise from the phone's natural position; held as the screen is until a sensor says otherwise. */
     private int held;
     private File photo;
@@ -59,6 +62,7 @@ public class ConversationCameraActivity extends BaseActivity implements SurfaceH
         surface = ((SurfaceView) findViewById(R.id.camera_new_surfaceView)).getHolder();
         surface.setType(SurfaceHolder.SURFACE_TYPE_PUSH_BUFFERS); // needed before Android 3
         surface.addCallback(this);
+        ask(Permissions.CAMERA, () -> { answered = true; startPreview(); });
     }
 
     @Override protected void onResume() {
@@ -85,7 +89,7 @@ public class ConversationCameraActivity extends BaseActivity implements SurfaceH
     @Override public void surfaceDestroyed(SurfaceHolder holder) { surfaceReady = false; release(); }
 
     private void startPreview() {
-        if (!resumed || !surfaceReady || reviewing || previewing) return;
+        if (!answered || !resumed || !surfaceReady || reviewing || previewing) return;
         try {
             if (camera == null) {
                 camera = open();

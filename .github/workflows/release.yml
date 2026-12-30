@@ -1,0 +1,37 @@
+# Runs for a version tag, which ./release.sh makes. Needs the secrets that ./ci-secrets.sh sets.
+name: Release
+on:
+  push:
+    tags: ['v*']
+concurrency: release
+permissions:
+  contents: write
+  pages: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: ./ci-sdk.sh
+      - run: ./test.sh
+      - name: Get the signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          [ -n "$KEYSTORE_BASE64" ] && [ -n "$KEYSTORE_PASSWORD" ] || { echo "::error::The signing secrets are missing: run ./ci-secrets.sh once"; exit 1; }
+          umask 077; mkdir keystore
+          printf %s "$KEYSTORE_BASE64" | base64 -d > keystore/messenger.keystore
+          printf %s "$KEYSTORE_PASSWORD" > keystore/password.txt
+      - run: ./build.sh
+      - name: Remove the signing key
+        if: always()
+        run: rm -rf keystore
+      - run: ./publish.sh

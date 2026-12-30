@@ -19,4 +19,5 @@
     <string name="chat_camera_unavailable">The camera is not available. Another app may be using it.</string>
     <string name="chat_photo_failed">The photo could not be saved.</string>
     <string name="chat_send">Send</string>
+    <string name="files_not_permitted">Allow access to storage to choose files here.</string>
 </resources>

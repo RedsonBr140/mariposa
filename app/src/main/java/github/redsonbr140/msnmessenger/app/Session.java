@@ -6,6 +6,7 @@ import android.content.Intent;
 import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
 import android.os.PowerManager;
+import android.util.Log;
 import android.os.SystemClock;
 
 import github.redsonbr140.msnmessenger.compat.Alarms;
@@ -87,7 +88,8 @@ public final class Session extends Events.Adapter {
         failures = 0;
         app.autoReply.reset();
         app.prefs.set(Prefs.EMAIL, who.email);
-        app.startService(new Intent(app, MessengerService.class));
+        try { app.startService(new Intent(app, MessengerService.class)); }
+        catch (IllegalStateException e) { Log.w("Session", "Not in front, so without the service", e); }   // Android 8 and later
         connect();
     }
 

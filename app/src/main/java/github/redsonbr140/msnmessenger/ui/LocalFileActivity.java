@@ -14,6 +14,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.compat.Permissions;
 import github.redsonbr140.msnmessenger.ui.chat.ChatFiles;
 import github.redsonbr140.msnmessenger.ui.chat.Work;
 import github.redsonbr140.msnmessenger.ui.view.MsnDialog;
@@ -63,7 +64,11 @@ public class LocalFileActivity extends BaseActivity {
         if (source == null) for (int id : new int[] { R.id.savefile, R.id.savebtn, R.id.tv001 }) findViewById(id).setVisibility(View.GONE);
         root = Environment.getExternalStorageDirectory();
         String last = state == null ? null : state.getString(STATE_DIR);
-        show(last == null ? root : new File(last));
+        dir = last == null ? root : new File(last);
+        ask(Permissions.STORAGE, () -> {
+            show(dir);
+            if (!Permissions.has(this, Permissions.STORAGE)) Toast.makeText(this, R.string.files_not_permitted, Toast.LENGTH_LONG).show();
+        });
     }
 
     @Override protected void onSaveInstanceState(Bundle out) {

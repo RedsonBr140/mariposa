@@ -1,5 +1,11 @@
 package github.redsonbr140.msnmessenger.ui.chat;
 
+import github.redsonbr140.msnmessenger.compat.Permissions;
+import github.redsonbr140.msnmessenger.compat.Compat;
+import github.redsonbr140.msnmessenger.app.App;
+import android.content.Context;
+import java.util.ArrayList;
+import java.util.List;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
@@ -35,10 +41,22 @@ public final class ChatFiles {
     /** Photos and voice clips made here. */
     public static File sentDir() { return dir("MSN/Sent"); }
 
+    /** Without the permission for the storage card, in the application's own folder on it, which needs none. */
     private static File dir(String name) {
-        File d = new File(Environment.getExternalStorageDirectory(), name);
+        Context c = App.get();
+        File own = Permissions.has(c, Permissions.STORAGE) ? null : c.getExternalFilesDir(null);
+        File d = new File(own != null ? own : Environment.getExternalStorageDirectory(), name);
         d.mkdirs();
         return d;
+    }
+
+    /** Every folder that files may have been stored in, whatever was permitted at the time. */
+    public static List<File> folders() {
+        List<File> out = new ArrayList<File>();
+        out.add(new File(Environment.getExternalStorageDirectory(), "MSN"));
+        File own = Compat.atLeast(23) ? App.get().getExternalFilesDir(null) : null;
+        if (own != null) out.add(new File(own, "MSN"));
+        return out;
     }
 
     public static boolean mounted() { return Environment.MEDIA_MOUNTED.equals(Environment.getExternalStorageState()); }
@@ -124,8 +142,10 @@ public final class ChatFiles {
     public static void open(Activity a, String path) {
         File f = path == null ? null : new File(path);
         if (f == null || !f.exists()) { Toast.makeText(a, R.string.chat_file_missing, Toast.LENGTH_LONG).show(); return; }
-        Intent i = new Intent(Intent.ACTION_VIEW).setDataAndType(Uri.fromFile(f), mimeType(f.getName()));
-        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        // Applications made for Android 7 or newer may not hand out plain paths.
+        Uri uri = Compat.atLeast(24) ? ChatFileProvider.uri(a.getPackageName(), f) : Uri.fromFile(f);
+        Intent i = new Intent(Intent.ACTION_VIEW).setDataAndType(uri, mimeType(f.getName()));
+        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_GRANT_READ_URI_PERMISSION);
         try {
             a.startActivity(i);
         } catch (ActivityNotFoundException e) {
@@ -133,7 +153,7 @@ public final class ChatFiles {
         }
     }
 
-    private static String mimeType(String name) {
+    static String mimeType(String name) {
         String e = extension(name);
         if (e.length() == 0) return "*/*";
         if (e.equals(".amr")) return "audio/*";

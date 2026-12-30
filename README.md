@@ -4,16 +4,12 @@ An unofficial Messenger for Android 2.3 and newer that signs in to [CrossTalk](h
 
 ![Contacts, chats and a conversation on Android 4.3, with made-up contacts](docs/screenshots/android-4.3.png)
 
-**This is a beta (0.9).** The program is new code. It is not made, approved or supported by Microsoft, MSN China, CrossTalk or the makers of Messenger Plus!.
+**This is a beta.** The program is new code. It is not made, approved or supported by Microsoft, MSN China, CrossTalk or the makers of Messenger Plus!.
 
 ## Install
 
-1. Get the `.apk` from [Releases](https://github.com/RedsonBr140/mariposa/releases).
+1. From [Releases](https://github.com/RedsonBr140/mariposa/releases), get the file for your phone: `android-5-and-newer.apk` or `android-2.3-to-4.4.apk`.
 2. Open it on the phone and allow installing from unknown sources.
-
-Android 14 and newer refuse applications made for versions as old as 4.3. There it only installs from a computer:
-
-    adb install --bypass-low-target-sdk-block mariposa-0.9-beta.apk
 
 You need a CrossTalk account. The application looks for new versions on this project's page and asks before installing one.
 
@@ -32,16 +28,16 @@ You need a CrossTalk account. The application looks for new versions on this pro
 
 ## Build
 
-On Windows with Git Bash, JDK 21 and the Android SDK (build-tools 35.0.1, platforms android-10 and android-35), and your own signing key as
-`keystore/messenger.keystore` with its password in `keystore/password.txt`:
+On Linux, or on Windows with Git Bash, with JDK 21 and the Android SDK (build-tools 35.0.1, platforms android-10 and android-35). To get
+signed packages, put your own key in `keystore/messenger.keystore` and its password in `keystore/password.txt`:
 
-    ./build.sh          # build/messenger.apk
+    ./build.sh          # both packages, in build/
     ./test.sh           # protocol self-check, no network
 
 [How it is built](docs/ARCHITECTURE.md) has the rest.
 
 ## Rights
 
-No licence has been chosen for the code yet. The pictures, sounds and original texts of the interface belong to Microsoft and are not covered by any
-licence given here; Weibo's logo belongs to Sina. Included: [DejaVu Sans](app/src/main/assets/DejaVuSans-LICENSE.txt) and parts of
+The code is under the [MIT licence](LICENSE). **The licence does not cover the pictures, sounds and original texts of the interface:** they belong to
+Microsoft, and Weibo's logo belongs to Sina. Included: [DejaVu Sans](app/src/main/assets/DejaVuSans-LICENSE.txt) and parts of
 [Bouncy Castle](app/src/main/assets/BouncyCastle-LICENSE.txt).

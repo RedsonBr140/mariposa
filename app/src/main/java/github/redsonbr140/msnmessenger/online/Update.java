@@ -4,6 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 
 import github.redsonbr140.msnmessenger.compat.ApkInstaller;
+import github.redsonbr140.msnmessenger.compat.Compat;
 
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -16,7 +17,10 @@ import java.security.DigestOutputStream;
 import java.security.MessageDigest;
 import java.util.Locale;
 
-/** A published version: {"versionCode": 2, "versionName": "1.1", "notes": "...", "apk": "https://...", "sha256": "..."}. */
+/**
+ * A published version: {"versionCode": 2, "versionName": "1.1", "notes": "...", "apk": "https://...", "sha256": "...",
+ * "modern": {"minSdk": 21, "apk": "https://...", "sha256": "..."}}. The second package is for phones with at least that Android version.
+ */
 public final class Update {
     /** The downloaded file is not the one that was announced. */
     public static final class Damaged extends IOException {
@@ -38,8 +42,10 @@ public final class Update {
         versionCode = o.getInt("versionCode");
         versionName = o.getString("versionName");
         notes = o.optString("notes").replace("\r\n", "\n");
-        apk = o.getString("apk");
-        sha256 = o.getString("sha256").toLowerCase(Locale.US);
+        JSONObject modern = o.optJSONObject("modern");
+        JSONObject file = modern != null && Compat.atLeast(modern.getInt("minSdk")) ? modern : o;
+        apk = file.getString("apk");
+        sha256 = file.getString("sha256").toLowerCase(Locale.US);
         if (!apk.startsWith("https://")) throw new JSONException("apk must be an https address");
         if (!sha256.matches("[0-9a-f]{64}")) throw new JSONException("sha256 must be 64 hexadecimal digits");
     }

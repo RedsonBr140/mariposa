@@ -13,6 +13,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.compat.Permissions;
 import github.redsonbr140.msnmessenger.app.App;
 import github.redsonbr140.msnmessenger.app.AppLock;
 import github.redsonbr140.msnmessenger.app.Events;
@@ -26,6 +27,7 @@ import java.util.List;
 
 /** Common behaviour of every screen: access to App, event registration, night mode, notices and session checks. */
 public abstract class BaseActivity extends Activity {
+    private static final int PERMISSION = 9000;
     private static final long NOTICE_TIME = 20 * 1000;
     /** Screens that have a notice strip: its cover, which a tap dismisses, and its text. */
     private static final int[][] NOTICES = {
@@ -40,6 +42,7 @@ public abstract class BaseActivity extends Activity {
     private final List<Dialog> dialogs = new ArrayList<Dialog>();
     private final Handler handler = new Handler();
     private boolean destroyed;
+    private Runnable afterAnswer;
     private View notice;
     private final Runnable hideNotice = new Runnable() {
         @Override public void run() { if (notice != null) notice.setVisibility(View.GONE); }
@@ -172,6 +175,21 @@ public abstract class BaseActivity extends Activity {
                     app.msn.addContact(email, null, main((ok, error) -> { if (!ok) notice(getString(R.string.fail_addContact)); }));
                 })
                 .negative(R.string.dialog_str_refuse, () -> app.msn.answerAddRequest(email, false)).show();
+    }
+
+    /** Asks for a permission if it is missing, then carries on whatever the answer was: check with Permissions.has where it matters. */
+    public final void ask(String permission, Runnable then) {
+        if (Permissions.has(this, permission)) { then.run(); return; }
+        afterAnswer = then;
+        Permissions.request(this, permission, PERMISSION);
+    }
+
+    /** Android 6 and later. An empty answer means that the question is still open, for example after the screen was turned. */
+    public void onRequestPermissionsResult(int code, String[] permissions, int[] granted) {
+        if (code != PERMISSION || granted.length == 0 || afterAnswer == null) return;
+        Runnable then = afterAnswer;
+        afterAnswer = null;
+        handler.post(() -> { if (!destroyed && !isFinishing()) then.run(); });   // after onResume
     }
 
     protected final void hideKeyboard(View field) {

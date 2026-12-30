@@ -3,6 +3,7 @@ package github.redsonbr140.msnmessenger.ui;
 import android.app.ProgressDialog;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.compat.Permissions;
 import github.redsonbr140.msnmessenger.app.App;
 import github.redsonbr140.msnmessenger.app.ContactNames;
 import github.redsonbr140.msnmessenger.core.ChatLog;
@@ -46,7 +47,7 @@ final class ChatExport {
         if (!ChatFiles.checkCard(screen)) return;
         new MsnDialog(screen, R.string.lock_export, R.drawable.pop_icon_choose)
                 .items(new String[] { screen.getString(R.string.lock_export_text), screen.getString(R.string.lock_export_html) },
-                        which -> new ChatExport(screen, peer, which == 1).start(screen)).show();
+                        which -> screen.ask(Permissions.STORAGE, () -> new ChatExport(screen, peer, which == 1).start(screen))).show();
     }
 
     private void start(BaseActivity screen) {

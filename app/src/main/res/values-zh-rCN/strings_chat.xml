@@ -19,4 +19,5 @@
     <string name="chat_camera_unavailable">相机不可用，可能正被其他应用占用</string>
     <string name="chat_photo_failed">照片保存失败</string>
     <string name="chat_send">发送</string>
+    <string name="files_not_permitted">请允许访问存储空间，以便在此选择文件。</string>
 </resources>
