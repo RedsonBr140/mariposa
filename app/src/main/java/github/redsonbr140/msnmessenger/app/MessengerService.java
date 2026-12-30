@@ -74,6 +74,7 @@ public class MessengerService extends Service {
             if (!app.session.restore()) { stopSelf(); return START_NOT_STICKY; }
         } else if (intent != null && RETRY.equals(intent.getAction())) app.session.retry();
         else if (intent != null && Statuses.TIME_UP.equals(intent.getAction())) app.statuses.timeUp();
+        else showStatus();
         return START_STICKY;
     }
 

@@ -15,6 +15,8 @@ import android.widget.ImageView;
 import android.widget.TextView;
 
 import github.redsonbr140.msnmessenger.R;
+import github.redsonbr140.msnmessenger.app.MessengerService;
+import github.redsonbr140.msnmessenger.compat.Compat;
 import github.redsonbr140.msnmessenger.app.App;
 import github.redsonbr140.msnmessenger.app.AppLock;
 import github.redsonbr140.msnmessenger.app.Events;
@@ -95,6 +97,8 @@ public class MainActivity extends ActivityGroup {
         findViewById(R.id.main_body).setBackgroundColor(night ? Color.BLACK : Color.WHITE);
         findViewById(R.id.NightCover).setVisibility(night ? View.VISIBLE : View.GONE);
         updateBadge();
+        // Android 13 and later hide the status until the user has allowed notifications, which may have been just now.
+        if (Compat.atLeast(33) && !app.session.idle()) startService(new Intent(this, MessengerService.class));
     }
 
     @Override protected void onDestroy() {
