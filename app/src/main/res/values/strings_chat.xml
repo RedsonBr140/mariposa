@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_typing">%s is typing…</string>
+    <string name="chat_not_delivered">Not delivered</string>
+    <string name="chat_send_failed">The message could not be delivered.</string>
+    <string name="chat_nudge">Send a nudge</string>
+    <string name="chat_nudge_sent">You have sent a nudge.</string>
+    <string name="chat_nudge_wait">You cannot send nudges that often.</string>
+    <string name="chat_received_files">Received files</string>
+    <string name="chat_no_received_files">No files have been received.</string>
+    <string name="chat_share_weibo">Share on Weibo</string>
+    <string name="chat_file_missing">The file no longer exists.</string>
+    <string name="chat_no_app">No installed app can open this.</string>
+    <string name="chat_save_failed">The file could not be saved.</string>
+    <string name="chat_enter_name">Enter a file name.</string>
+    <string name="chat_cannot_send_file">The file was not sent. The contact must be online, and only one file can be transferred at a time.</string>
+    <string name="chat_play_failed">The recording could not be played.</string>
+    <string name="chat_record_failed">Recording failed. The clip may be too short, or the microphone may be in use.</string>
+    <string name="chat_camera_unavailable">The camera is not available. Another app may be using it.</string>
+    <string name="chat_photo_failed">The photo could not be saved.</string>
+    <string name="chat_send">Send</string>
+</resources>

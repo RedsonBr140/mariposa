@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_texts">Quick texts</string>
+    <string name="quick_add">Add a quick text</string>
+    <string name="quick_edit">Edit</string>
+    <string name="quick_send">Send now</string>
+    <string name="quick_insert">Insert into the message</string>
+    <string name="quick_delete">Delete the quick text \"%1$s\"?</string>
+    <string name="quick_name">Name:</string>
+    <string name="quick_text">Text:</string>
+    <string name="quick_automatic">When I type the name as a word, send the text instead</string>
+    <string name="quick_hint">The text may be a command, such as /me waves. A command replaces the name only if nothing else is typed.\n\nReplaced when sending: (!T) time, (!D) date, (!N) contact\'s name, (!M) contact\'s e-mail, (!PSM) contact\'s personal message, (!NP) my name, (!MYPSM) my personal message.</string>
+    <string name="quick_incomplete">Enter a name and a text.</string>
+    <string name="quick_not_a_word">To be replaced while typing, the name must be one word that does not start with /.</string>
+    <string name="quick_name_taken">There already is a quick text with this name.</string>
+    <string name="quick_empty">Nothing was sent: the message is empty.</string>
+    <string name="quick_lunch">Out to lunch</string>
+    <string name="all_question">Send this to all open chats?\n\n%2$s\n\nChats that will get it: %1$d</string>
+    <string name="all_only_text">/all can only send a message: text, /me, /noicon or /text.</string>
+    <string name="plus_background_gradient">Background gradient</string>
+    <string name="plus_pick_background_first">First background color</string>
+    <string name="plus_pick_background_last">Last background color</string>
+    <string name="all_nobody">Every open chat is with someone you blocked.</string>
+</resources>

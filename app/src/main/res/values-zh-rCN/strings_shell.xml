@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shell_password">密码:</string>
+    <string name="shell_recommend">我又在安卓手机上用MSN了，通过CrossTalk登录，了解更多：https://crosstalk.im</string>
+    <string name="shell_about">Mariposa：用于CrossTalk的Messenger。\n非官方客户端，与微软及MSN中国无关。\n版本: %1$s</string>
+    <string name="shell_no_app">手机上没有可以执行此操作的应用。</string>
+    <string name="shell_server_error">服务器拒绝或无法处理登录请求，请稍后再试。</string>
+    <string name="shell_signed_in_elsewhere">您的帐号已在其他地方登录，此处已退出。</string>
+    <string name="shell_bad_certificate">无法验证服务器身份，因此已断开连接。请检查手机日期，以及当前网络是否需要先登录。</string>
+    <string name="shell_file_offer">希望向您发送文件: %1$s</string>
+    <string name="shell_channel_status">连接状态</string>
+    <string name="shell_channel_messages">消息</string>
+
+    <string name="shell_start_chat">开始聊天</string>
+    <string name="shell_view_profile">查看详细资料</string>
+    <string name="shell_view_history">查看聊天记录</string>
+    <string name="shell_delete">删除联系人</string>
+    <string name="shell_profile_title">%1$s详细资料</string>
+    <string name="shell_also_block">阻止联系人发来的消息</string>
+    <string name="shell_delete_contact">此联系人%1$s将被删除，是否继续？</string>
+    <string name="shell_contact_deleted">联系人%1$s (%2$s)已经被成功删除</string>
+    <string name="shell_block_contact">你确定要阻止%1$s？\n如果阻止联系人，他/她将无法与您联机对话，也看不到您的联机状态</string>
+    <string name="shell_unblock_contact">如果取消阻止%1$s，他/她将可以看到您的状态并与您进行联机对话。是否取消阻止此人？</string>
+    <string name="shell_unblock_failed">解除阻止失败</string>
+    <string name="shell_add_contact_title">输入邮箱添加联系人</string>
+    <string name="shell_add_request">%1$s(%2$s)已将您添加为联系人</string>
+    <string name="shell_add_request_question">是否希望将%1$s(%2$s)添加到Messenger</string>
+
+    <string name="shell_edit_name">键入让其他人看到您的名称:</string>
+    <string name="shell_edit_message">键入让其他人看到您的个人信息:</string>
+    <string name="shell_group_name">组名称:</string>
+    <string name="shell_add_group">添加组</string>
+    <string name="shell_rename_group">重命名组</string>
+    <string name="shell_delete_group">删除组</string>
+    <string name="shell_delete_group_question">删除组%1$s？组内的联系人仍会保留在您的联系人列表中。</string>
+    <string name="shell_move_to_group">移动到组</string>
+    <string name="shell_group_failed">更改组失败</string>
+    <string name="shell_traffic">%1$d KB</string>
+    <string name="shell_no_traffic">此手机不统计单个应用的流量。</string>
+</resources>

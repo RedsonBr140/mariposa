@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Before Android 4.2 a check box counts its image as part of this padding. -->
+    <dimen name="checkbox_text">28dp</dimen>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/layout_your_name" android:singleLine="true" />
+    <EditText android:textSize="14.0sp" android:id="@id/modify_et_nickname" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+    <TextView android:id="@id/modify_tv_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/layout_your_message" />
+    <EditText android:textSize="14.0sp" android:id="@id/modify_et_profile" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="500" />
+    <LinearLayout android:id="@+id/plus_bar" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+      <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/plus_bold" android:text="B" android:textStyle="bold" android:textSize="13.0sp" android:padding="2.0dp" android:minWidth="0.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="2.0" />
+        <Button android:id="@+id/plus_italic" android:text="I" android:textStyle="italic" android:textSize="13.0sp" android:padding="2.0dp" android:minWidth="0.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="2.0" />
+        <Button android:id="@+id/plus_underline" android:text="U" android:textStyle="normal" android:textSize="13.0sp" android:padding="2.0dp" android:minWidth="0.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="2.0" />
+        <Button android:id="@+id/plus_strike" android:text="S" android:textStyle="normal" android:textSize="13.0sp" android:padding="2.0dp" android:minWidth="0.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="2.0" />
+        <Button android:id="@+id/plus_colour" android:text="@string/plus_colour" android:singleLine="true" android:textSize="13.0sp" android:padding="2.0dp" android:minWidth="0.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="3.0" />
+        <Button android:id="@+id/plus_gradient" android:text="@string/plus_gradient" android:singleLine="true" android:textSize="13.0sp" android:padding="2.0dp" android:minWidth="0.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="4.0" />
+      </LinearLayout>
+      <Button android:id="@+id/plus_background_gradient" android:text="@string/plus_background_gradient" android:singleLine="true" android:textSize="13.0sp" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" />
+    </LinearLayout>
+    <TextView android:id="@+id/plus_preview" android:textSize="14.0sp" android:textColor="@color/msn_black" android:background="@color/msn_white" android:padding="6.0dp" android:layout_marginTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="4" />
+</LinearLayout>

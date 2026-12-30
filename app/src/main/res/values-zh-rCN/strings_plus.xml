@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plus_colour">颜色</string>
+    <string name="plus_gradient">渐变</string>
+    <string name="plus_pick_colour">选择颜色</string>
+    <string name="plus_pick_first">起始颜色</string>
+    <string name="plus_pick_last">结束颜色</string>
+</resources>

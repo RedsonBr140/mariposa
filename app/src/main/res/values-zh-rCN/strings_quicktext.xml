@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_texts">快捷短语</string>
+    <string name="quick_add">添加快捷短语</string>
+    <string name="quick_edit">编辑</string>
+    <string name="quick_send">立即发送</string>
+    <string name="quick_insert">插入到消息中</string>
+    <string name="quick_delete">要删除快捷短语“%1$s”吗？</string>
+    <string name="quick_name">名称：</string>
+    <string name="quick_text">内容：</string>
+    <string name="quick_automatic">单独输入该名称时，发送对应内容</string>
+    <string name="quick_hint">内容可以是命令，例如 /me 挥手。命令仅在只输入了名称时才会替换。\n\n发送时会替换：(!T) 时间，(!D) 日期，(!N) 联系人昵称，(!M) 联系人邮箱，(!PSM) 联系人的个人信息，(!NP) 我的昵称，(!MYPSM) 我的个人信息。</string>
+    <string name="quick_incomplete">请输入名称和内容。</string>
+    <string name="quick_not_a_word">要在输入时替换，名称不能包含空格，也不能以 / 开头。</string>
+    <string name="quick_name_taken">已有同名的快捷短语。</string>
+    <string name="quick_empty">消息为空，未发送。</string>
+    <string name="quick_lunch">外出就餐</string>
+    <string name="all_question">要发送到所有打开的对话吗？\n\n%2$s\n\n将收到的对话数：%1$d</string>
+    <string name="all_only_text">/all 只能发送消息：文字、/me、/noicon 或 /text。</string>
+    <string name="plus_background_gradient">背景渐变</string>
+    <string name="plus_pick_background_first">起始背景颜色</string>
+    <string name="plus_pick_background_last">结束背景颜色</string>
+    <string name="all_nobody">打开的对话都是与已阻止的联系人。</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nickname_set">設定備註名稱</string>
+    <string name="nickname_label">%1$s 的備註名稱：</string>
+    <string name="nickname_hint">備註名稱只有你看得到。留空則顯示聯絡人自己的暱稱。</string>
+    <string name="nickname_own_name">對方暱稱：</string>
+</resources>

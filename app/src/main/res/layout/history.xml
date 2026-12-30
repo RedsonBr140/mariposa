@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/history_bg_color" android:background="@drawable/contacts_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/history_title" android:background="@drawable/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/history" style="@style/content_sixteen" />
+    <LinearLayout android:id="@id/history_bg" android:background="@drawable/reg_translucent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="35.0dp" android:layout_marginBottom="53.0dp" style="@style/sides5">
+        <ListView android:id="@id/listView1" android:background="@color/msn_transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="7.0dp" android:layout_marginRight="7.0dp" android:layout_marginBottom="5.0dp" android:listSelector="@drawable/list_selector" android:cacheColorHint="@color/msn_transparent" android:divider="@drawable/divide" android:dividerHeight="1.0dp" android:layout_below="@id/history_title" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/toolbar" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageButton android:layout_gravity="center" android:id="@id/history_btn_del" android:background="@drawable/deleteall_style" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/history_left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageButton android:layout_gravity="center" android:id="@id/history_bar2" android:background="@drawable/last_style" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/history_layout_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textColor="@color/msn_white" android:gravity="center_vertical" android:id="@id/current_page" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            <TextView android:textColor="@color/msn_white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" />
+            <TextView android:textColor="@color/msn_white" android:gravity="center_vertical" android:id="@id/total_page" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/history_right" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageButton android:layout_gravity="center" android:id="@id/history_bar3" android:background="@drawable/next_style" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageButton android:layout_gravity="center" android:id="@id/history_btn_back" android:background="@drawable/bottom_back" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plus_colour">Color</string>
+    <string name="plus_gradient">Gradient</string>
+    <string name="plus_pick_colour">Choose a color</string>
+    <string name="plus_pick_first">First color</string>
+    <string name="plus_pick_last">Last color</string>
+</resources>

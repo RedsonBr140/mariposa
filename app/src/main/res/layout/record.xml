@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/progress" android:layout_width="240.0dp" android:layout_height="wrap_content" android:max="90" style="?android:attr/progressBarStyleHorizontal" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/progress">
+        <Button android:id="@id/record" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_record_record" android:layout_alignParentLeft="true" />
+        <Button android:id="@id/stop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_record_stop" android:layout_centerHorizontal="true" />
+        <Button android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alert_dialog_cancel" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/weibo_chat_self" android:background="@drawable/chat_right" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="80.0dp" android:layout_alignParentRight="true">
+        <TextView android:textColor="@color/msn_black" android:id="@id/weibo_chat_self_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="18.0dp" android:layout_marginBottom="8.0dp" android:text="" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

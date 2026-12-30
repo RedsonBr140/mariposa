@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingTop="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/statuses_name" />
+            <EditText android:textSize="14.0sp" android:id="@+id/status_name" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/statuses_shows_as" />
+            <Button android:gravity="left|center" android:textSize="14.0sp" android:singleLine="true" android:id="@+id/status_presence" android:background="@drawable/edittext_style" android:drawableRight="@drawable/down_arrow" android:layout_width="match_parent" android:layout_height="48.0dp" />
+        </LinearLayout>
+        <include android:id="@+id/status_texts" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/modify_profile" />
+        <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/statuses_reply" />
+            <EditText android:textSize="14.0sp" android:id="@+id/status_reply" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="4" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/statuses_duration" />
+            <Button android:gravity="left|center" android:textSize="14.0sp" android:singleLine="true" android:id="@+id/status_duration" android:background="@drawable/edittext_style" android:drawableRight="@drawable/down_arrow" android:layout_width="match_parent" android:layout_height="48.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

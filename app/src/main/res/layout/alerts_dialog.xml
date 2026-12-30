@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="@color/msn_white" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_when" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_signed_in" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_signed_in" style="@style/MyCheckBox" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_signed_out" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_signed_out" style="@style/MyCheckBox" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_status" style="@style/MyCheckBox" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_name" style="@style/MyCheckBox" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_message" style="@style/MyCheckBox" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/msn_white" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_how" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_notify" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_notify" style="@style/MyCheckBox" />
+        <CheckBox android:textSize="16.0sp" android:textColor="@color/msn_white" android:id="@+id/alerts_sound" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/alerts_sound" style="@style/MyCheckBox" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/title_bar" android:background="@drawable/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <TextView android:textSize="16.0sp" android:textColor="@color/msn_white" android:gravity="center" android:id="@id/profile_tv_title" android:layout_width="200.0dp" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/back_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <RelativeLayout android:background="@drawable/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/profile_btn_nickname" android:background="@null" android:text="@string/nickname_set" android:textSize="14.0sp" android:textColor="@color/msn_white" android:singleLine="true" android:drawableLeft="@drawable/pop_icon_modify" android:drawablePadding="4.0dp" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <LinearLayout android:orientation="vertical" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                <ImageButton android:id="@id/profile_btn_back" android:background="@drawable/bottom_back" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/profile_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_below="@id/title_bar" android:layout_centerHorizontal="true">
+        <RelativeLayout android:id="@id/relativelayout_icon" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/details_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_online" />
+            <ImageView android:id="@id/details_icon_image" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_marginLeft="7.0dp" android:layout_marginTop="7.0dp" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/details_icon">
+            <TextView android:textColor="@color/msn_white" android:ellipsize="marquee" android:id="@id/profile_tv_name" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="100.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="9.0dp" android:text="Will Smith" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                <ImageView android:id="@id/profile_iv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="3.0dp" android:src="@drawable/status_online" />
+                <TextView android:textColor="@color/msn_white" android:gravity="center" android:id="@id/profile_tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="@string/layout_online" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textColor="@color/msn_black" android:gravity="left|center" android:id="@id/profile_tv_email" android:background="@drawable/email_bk" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/layout_email" android:layout_below="@id/profile_icon" style="@style/sides13" />
+    <LinearLayout android:gravity="center_horizontal" android:id="@id/second_command_line" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:layout_above="@id/back_bar" style="@style/sides13">
+        <Button android:gravity="center" android:layout_gravity="center" android:id="@id/profile_btn_block" android:background="@drawable/btn1_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="@string/layout_block" android:layout_weight="1.0" />
+        <Button android:gravity="center" android:layout_gravity="center" android:id="@id/profile_btn_del" android:background="@drawable/btn1_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginBottom="2.0dp" android:text="@string/layout_delete" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:id="@id/first_command_line" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:layout_above="@id/second_command_line" style="@style/sides13">
+        <Button android:gravity="center" android:layout_gravity="center" android:id="@id/profile_btn_talk" android:background="@drawable/btn1_style" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/layout_chat" android:layout_weight="1.0" />
+        <Button android:gravity="center" android:layout_gravity="center" android:id="@id/profile_btn_history" android:background="@drawable/btn1_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/layout_history" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:textColor="@color/msn_black" android:id="@id/profile_tv_profile" android:background="@drawable/profile_bk" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:text="@string/layout_message" android:layout_above="@id/first_command_line" android:layout_below="@id/profile_tv_email" style="@style/sides13" />
+</RelativeLayout>

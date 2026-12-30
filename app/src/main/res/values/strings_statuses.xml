@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="statuses_manage">Personalized statuses</string>
+    <string name="statuses_turn_off">Turn off</string>
+    <string name="statuses_new">New status</string>
+    <string name="statuses_edit">Edit status</string>
+    <string name="statuses_delete">Delete</string>
+    <string name="statuses_delete_question">Delete the status \"%1$s\"?</string>
+    <string name="statuses_name">Name:</string>
+    <string name="statuses_shows_as">Shows you as:</string>
+    <string name="statuses_tag">Tag after your name (optional):</string>
+    <string name="statuses_message">Personal message (optional):</string>
+    <string name="statuses_reply">Automatic reply (optional):</string>
+    <string name="statuses_duration">Ends by itself after:</string>
+    <string name="statuses_no_limit">No time limit</string>
+    <string name="statuses_minutes">%1$d min</string>
+    <string name="statuses_hours">%1$d h</string>
+    <string name="statuses_lunch">Out to lunch</string>
+    <string name="statuses_needs_name">Give the status a name.</string>
+    <string name="statuses_not_connected">You can use a personalized status once you are connected.</string>
+</resources>

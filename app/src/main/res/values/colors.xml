@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="register_lightblue">#0099ff</color>
+    <color name="msn_black">#000000</color>
+    <color name="msn_white">#ffffff</color>
+    <color name="msn_blue">#9ddefc</color>
+    <color name="msn_transparent">#00000000</color>
+</resources>

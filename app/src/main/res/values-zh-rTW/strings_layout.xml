@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts the original layouts had only in Simplified Chinese. -->
+<resources>
+    <string name="layout_message">個性簽名:</string>
+    <string name="layout_email">信箱:</string>
+    <string name="layout_bookmarks">書籤</string>
+    <string name="layout_delete">刪除連絡人</string>
+    <string name="layout_block">封鎖連絡人</string>
+    <string name="layout_block_messages">封鎖連絡人傳來的訊息</string>
+    <string name="layout_send">傳送</string>
+    <string name="layout_password">密碼:</string>
+    <string name="layout_chat">開始聊天</string>
+    <string name="layout_history">檢視聊天記錄</string>
+    <string name="layout_me">我</string>
+    <string name="layout_online">線上</string>
+    <string name="layout_view">檢視</string>
+    <string name="layout_loading">正在載入頁面……</string>
+    <string name="layout_code">正在載入驗證碼</string>
+    <string name="layout_register">註冊</string>
+    <string name="layout_sign_in">登入</string>
+    <string name="layout_ok">確定</string>
+    <string name="layout_new_version">偵測到新版本</string>
+    <string name="layout_add_email">輸入信箱以新增連絡人</string>
+    <string name="layout_your_message">輸入讓其他人看到的個人訊息:</string>
+    <string name="layout_your_name">輸入讓其他人看到的名稱:</string>
+</resources>

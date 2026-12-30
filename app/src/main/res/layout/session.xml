@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/sessiontop" android:background="@color/msn_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:id="@id/session_topbar" android:background="@drawable/login_title" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/main_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/text_chats" />
+    </LinearLayout>
+    <ListView android:id="@id/session_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:listSelector="@drawable/friend_list_style" android:cacheColorHint="@color/msn_white" android:divider="#b0e0e6" android:dividerHeight="1.0dp" />
+</LinearLayout>

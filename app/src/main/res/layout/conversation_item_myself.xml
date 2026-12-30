@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/item_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:src="@drawable/contact_status_s_online" android:layout_alignParentRight="true" />
+        <RelativeLayout android:id="@id/icon_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignLeft="@id/item_head" android:layout_alignTop="@id/item_head" android:layout_alignRight="@id/item_head" android:layout_alignBottom="@id/item_head" android:layout_alignParentRight="true">
+            <ImageView android:id="@id/item_head_image" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginBottom="5.0dp" android:layout_toLeftOf="@id/icon_head">
+            <TextView android:id="@id/item_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="52.0dp" android:layout_alignParentRight="true" style="@style/content_eleven" />
+            <LinearLayout android:orientation="vertical" android:id="@id/parentlinear" android:background="@drawable/chat_right" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/item_time" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_texts">快速文字</string>
+    <string name="quick_add">新增快速文字</string>
+    <string name="quick_edit">編輯</string>
+    <string name="quick_send">立即傳送</string>
+    <string name="quick_insert">插入到訊息中</string>
+    <string name="quick_delete">要刪除快速文字「%1$s」嗎？</string>
+    <string name="quick_name">名稱：</string>
+    <string name="quick_text">內容：</string>
+    <string name="quick_automatic">單獨輸入此名稱時，傳送對應內容</string>
+    <string name="quick_hint">內容可以是指令，例如 /me 揮手。指令僅在只輸入了名稱時才會取代。\n\n傳送時會取代：(!T) 時間，(!D) 日期，(!N) 連絡人暱稱，(!M) 連絡人電子郵件，(!PSM) 連絡人的個人訊息，(!NP) 我的暱稱，(!MYPSM) 我的個人訊息。</string>
+    <string name="quick_incomplete">請輸入名稱和內容。</string>
+    <string name="quick_not_a_word">要在輸入時取代，名稱不能包含空格，也不能以 / 開頭。</string>
+    <string name="quick_name_taken">已有同名的快速文字。</string>
+    <string name="quick_empty">訊息是空的，未傳送。</string>
+    <string name="quick_lunch">外出用餐</string>
+    <string name="all_question">要傳送到所有開啟的對話嗎？\n\n%2$s\n\n將收到的對話數：%1$d</string>
+    <string name="all_only_text">/all 只能傳送訊息：文字、/me、/noicon 或 /text。</string>
+    <string name="plus_background_gradient">背景漸層</string>
+    <string name="plus_pick_background_first">起始背景顏色</string>
+    <string name="plus_pick_background_last">結束背景顏色</string>
+    <string name="all_nobody">開啟的對話都是與已封鎖的連絡人。</string>
+</resources>

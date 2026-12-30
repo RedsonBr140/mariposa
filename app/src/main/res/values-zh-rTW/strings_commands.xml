@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cmd_unknown">沒有 /%1$s 指令。輸入 /help 查看清單，或輸入 //%1$s 作為文字傳送。</string>
+    <string name="cmd_needs_text">/%1$s 後面需要輸入文字。</string>
+    <string name="cmd_takes_no_text">/%1$s 後面不能帶文字。要作為訊息傳送，請以 // 開頭。</string>
+    <string name="cmd_offline">此連絡人已離線，無法接收來電振動。</string>
+    <string name="cmd_status">您的狀態：%1$s</string>
+    <string name="cmd_name_changed">您的暱稱已變更。</string>
+    <string name="cmd_psm_changed">您的個人訊息已變更。</string>
+    <string name="cmd_not_contact">此人不在您的連絡人清單中。</string>
+    <string name="cmd_blocked">此連絡人已被封鎖。</string>
+    <string name="cmd_not_blocked">此連絡人未被封鎖。</string>
+    <string name="cmd_help">/nudge：傳送來電振動\n/me 文字：描述您在做什麼\n/online /busy /away /invisible：變更狀態\n/brb /lunch /call：馬上回來、外出用餐、通話中\n/name 文字：變更暱稱\n/psm 文字：變更個人訊息\n/noicon 文字：傳送時不顯示表情符號\n/text 文字：按原樣傳送，[b] 等代碼保持為文字\n/all 文字：確認後傳送到所有開啟的對話\n/clear：清空此對話（保留聊天記錄）\n/block /unblock：封鎖或解除封鎖此連絡人\n/close：關閉此對話\n/signout：登出\n/find 文字：搜尋此對話\n/lock：鎖定應用程式\n//文字：傳送以 / 開頭的文字\n訊息中的 (!T) (!D) (!N) (!M) (!PSM) (!NP) (!MYPSM)：時間、日期、連絡人的暱稱、電子郵件和個人訊息、您的暱稱和個人訊息</string>
+    <string name="auto_reply">離開或忙碌時自動回覆</string>
+    <string name="auto_reply_text">回覆內容（點選修改）</string>
+    <string name="auto_reply_default">我現在不在，回來後會回覆您。</string>
+    <string name="auto_reply_sent">自動回覆：%1$s</string>
+</resources>

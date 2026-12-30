@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/quick_name" />
+        <EditText android:textSize="14.0sp" android:id="@+id/quick_name" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="30" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/quick_text" />
+        <EditText android:textSize="14.0sp" android:id="@+id/quick_text" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine|textCapSentences" android:maxLines="4" android:maxLength="400" />
+        <CheckBox android:id="@+id/quick_automatic" android:textSize="14.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/quick_automatic" />
+        <TextView android:textSize="12.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/quick_hint" />
+    </LinearLayout>
+</ScrollView>

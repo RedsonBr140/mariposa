@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/maintop" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/toolbar_in_main" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/main_toolsbar" />
+        <LinearLayout android:id="@id/main_body" android:background="@color/msn_white" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/toolbar_in_main" />
+        <RelativeLayout android:id="@id/NightCover" android:background="#55000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/toEraseNotify" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/notify_toast" android:background="@drawable/rectangle_textview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="50.0dp" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/alert_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:src="@drawable/error_icon" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/notify_errorInfo" android:background="#ff232323" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Notification Here Test length" android:layout_toRightOf="@id/alert_icon" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

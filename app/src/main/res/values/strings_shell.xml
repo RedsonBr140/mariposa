@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shell_password">Password:</string>
+    <string name="shell_recommend">I am using MSN Messenger on Android again, with CrossTalk. Find out more: https://crosstalk.im</string>
+    <string name="shell_about">Mariposa, a Messenger for CrossTalk.\nAn unofficial client. Not connected with Microsoft or MSN China.\nVersion: %1$s</string>
+    <string name="shell_no_app">There is no app on this phone that can do this.</string>
+    <string name="shell_server_error">The server refused or did not understand the sign-in. Please try again later.</string>
+    <string name="shell_signed_in_elsewhere">You have signed in from another place, so you were signed out here.</string>
+    <string name="shell_bad_certificate">The server could not be verified, so the connection was closed. Check the date on this phone, and whether this network asks you to sign in first.</string>
+    <string name="shell_file_offer">Wants to send you a file: %1$s</string>
+    <string name="shell_channel_status">Connection status</string>
+    <string name="shell_channel_messages">Messages</string>
+
+    <string name="shell_start_chat">Start a chat</string>
+    <string name="shell_view_profile">View profile</string>
+    <string name="shell_view_history">View conversation history</string>
+    <string name="shell_delete">Delete the contact</string>
+    <string name="shell_profile_title">%1$s - Detailed profile</string>
+    <string name="shell_also_block">Also block messages from this contact</string>
+    <string name="shell_delete_contact">%1$s will be deleted from your contacts. Continue?</string>
+    <string name="shell_contact_deleted">%1$s (%2$s) has been deleted.</string>
+    <string name="shell_block_contact">Are you sure you want to block %1$s?\nA blocked contact cannot chat with you or see your online status.</string>
+    <string name="shell_unblock_contact">%1$s will be able to see your online status and chat with you. Do you want to unblock this contact?</string>
+    <string name="shell_unblock_failed">Failed to unblock the contact.</string>
+    <string name="shell_add_contact_title">Enter an email address to add a contact</string>
+    <string name="shell_add_request">%1$s (%2$s) has added you as a contact.</string>
+    <string name="shell_add_request_question">%1$s (%2$s) has added you as a contact. Do you want to add this person to Messenger?</string>
+
+    <string name="shell_edit_name">Enter the name other people see:</string>
+    <string name="shell_edit_message">Enter the personal message other people see:</string>
+    <string name="shell_group_name">Group name:</string>
+    <string name="shell_add_group">Add a group</string>
+    <string name="shell_rename_group">Rename the group</string>
+    <string name="shell_delete_group">Delete the group</string>
+    <string name="shell_delete_group_question">Delete the group %1$s? Its contacts stay in your contact list.</string>
+    <string name="shell_move_to_group">Move to a group</string>
+    <string name="shell_group_failed">The change to your groups failed.</string>
+    <string name="shell_traffic">%1$d KB</string>
+    <string name="shell_no_traffic">This phone does not count traffic per app.</string>
+</resources>

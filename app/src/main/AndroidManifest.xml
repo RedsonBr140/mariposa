@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="github.redsonbr140.msnmessenger" android:versionCode="2" android:versionName="0.9-beta">
+    <application android:allowBackup="false" android:debuggable="false" android:icon="@drawable/msn" android:label="@string/app_name" android:name=".app.App" android:taskAffinity="github.redsonbr140.msnmessenger" android:theme="@android:style/Theme.NoTitleBar">
+        <activity android:alwaysRetainTaskState="true" android:label="@string/app_name" android:exported="true" android:name=".ui.SplashActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:exported="false" android:name=".ui.MainActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.LoginActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="stateHidden"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.RegisterActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.ContactListActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.ContactInfoActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.AddRosterActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.SettingsActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.SessionListActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.ConversationActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.HistoryActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.EventHistoryActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.CleanUpActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.LocalFileActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.WebInfoActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.FileBrowserActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.ConversationCameraActivity" android:screenOrientation="landscape" android:taskAffinity="github.redsonbr140.msnmessenger" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.SessionNotLoginActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.BookMarkActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.NotificationActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.WeiboLoginActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:theme="@android:style/Theme.Dialog"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.WeiboAssistActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:exported="false" android:name=".ui.LockActivity" android:screenOrientation="portrait" android:taskAffinity="github.redsonbr140.msnmessenger" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.ErrorActivity" android:taskAffinity="github.redsonbr140.msnmessenger"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name=".ui.UpdateDialogActivity" android:configChanges="orientation|keyboardHidden|screenSize" android:taskAffinity="github.redsonbr140.msnmessenger" android:theme="@android:style/Theme.Dialog"/>
+        <activity android:exported="true" android:name=".ui.ImUrlActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="msn" android:scheme="imto"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".app.MessengerService" android:exported="false"/>
+        <provider android:name=".online.UpdateProvider" android:authorities="github.redsonbr140.msnmessenger.updates" android:exported="false" android:grantUriPermissions="true"/>
+    </application>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+</manifest>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_typing">%s 正在输入…</string>
+    <string name="chat_not_delivered">未送达</string>
+    <string name="chat_send_failed">消息发送失败</string>
+    <string name="chat_nudge">发送闪屏振动</string>
+    <string name="chat_nudge_sent">您发送了一个闪屏振动</string>
+    <string name="chat_nudge_wait">您不能如此频繁地发送闪屏振动</string>
+    <string name="chat_received_files">已接收的文件</string>
+    <string name="chat_no_received_files">没有已接收的文件</string>
+    <string name="chat_share_weibo">分享到微博</string>
+    <string name="chat_file_missing">文件已不存在</string>
+    <string name="chat_no_app">没有可以打开此内容的应用</string>
+    <string name="chat_save_failed">文件保存失败</string>
+    <string name="chat_enter_name">请输入文件名</string>
+    <string name="chat_cannot_send_file">文件未发送。对方必须在线，且一次只能传送一个文件</string>
+    <string name="chat_play_failed">无法播放该录音</string>
+    <string name="chat_record_failed">录音失败，可能是录音时间太短或麦克风正被占用</string>
+    <string name="chat_camera_unavailable">相机不可用，可能正被其他应用占用</string>
+    <string name="chat_photo_failed">照片保存失败</string>
+    <string name="chat_send">发送</string>
+</resources>

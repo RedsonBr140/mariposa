@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/clearFocuse" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/Liner1" android:background="@drawable/login_title_56" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+            <ImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/contact_top_hide" />
+            <ImageView android:id="@id/icon_image" android:focusable="false" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="5.0dp" android:layout_marginTop="5.0dp" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:id="@id/nickname" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:maxWidth="160.0dp" android:minWidth="20.0dp" android:singleLine="true" android:layout_toRightOf="@id/icon" style="@style/content_sixteen" />
+            <TextView android:id="@id/online_status" android:singleLine="true" android:ellipsize="end" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_toRightOf="@id/nickname" style="@style/content_sixteen" />
+            <TextView android:textSize="16.0sp" android:textColor="#676767" android:ellipsize="marquee" android:id="@id/profile" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="2.0dp" android:singleLine="true" android:layout_toRightOf="@id/icon" android:layout_below="@id/nickname" android:marqueeRepeatLimit="marquee_forever" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/serach_L" android:background="@drawable/serach_bg" android:paddingLeft="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/Liner1">
+        <Button android:id="@id/add" android:background="@drawable/add_linkman_style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:layout_alignParentRight="true" />
+        <EditText android:textSize="13.0sp" android:id="@id/serach" android:background="@drawable/sreachedittext_style" android:paddingLeft="30.0dp" android:paddingRight="10.0dp" android:nextFocusLeft="@id/serach" android:nextFocusUp="@id/serach" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="8.0dp" android:hint="@string/search_hint" android:singleLine="true" android:layout_toLeftOf="@id/add" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/blankBack" android:background="@color/msn_white" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/serach_L">
+        <ExpandableListView android:id="@id/main_contact_explist" android:fadingEdge="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:listSelector="@drawable/friend_list_style" android:drawSelectorOnTop="false" android:scrollingCache="false" android:cacheColorHint="@color/msn_white" android:groupIndicator="@null" android:divider="#d6eff7" android:dividerHeight="1.0dp" android:layout_below="@id/serach_L" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/adView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/adImage" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="left" android:orientation="horizontal" android:id="@id/updateView" android:background="@drawable/u74" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <ProgressBar android:id="@id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="10.0dp" style="?android:attr/progressBarStyleSmallTitle" />
+        <TextView android:textColor="@android:color/white" android:id="@id/progresstext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/filebrowser_bg" android:background="@drawable/contacts_background" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/file_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/file_back" />
+            <TextView android:textSize="18.0sp" android:textStyle="italic" android:textColor="@color/msn_black" android:id="@id/mPath" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ListView android:id="@id/locallist" android:layout_width="match_parent" android:layout_height="wrap_content" android:cacheColorHint="@color/msn_transparent" android:layout_weight="1.0" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0sp" android:textColor="#171717" android:id="@id/tv001" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wenjian" />
+            <EditText android:textSize="15.0sp" android:id="@id/savefile" android:layout_width="210.0dp" android:layout_height="50.0dp" />
+            <Button android:id="@id/savebtn" android:layout_width="wrap_content" android:layout_height="50.0dp" android:text="@string/filesave" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/nightcover_file" android:background="#55000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

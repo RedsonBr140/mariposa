@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<github.redsonbr140.msnmessenger.ui.view.ResizeLayout android:orientation="vertical" android:id="@id/cons_root" android:background="@color/msn_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/cons_sessionbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/conv_bar" android:background="@drawable/session_bar" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/cons_iv_emoticon" android:paddingRight="5.0dp" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:src="@drawable/emotion" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <Button android:textColor="@color/msn_white" android:layout_gravity="center" android:id="@id/cons_btn_send" android:background="@drawable/btn_send" android:nextFocusDown="@id/cons_btn_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" android:text="@string/layout_send" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <EditText android:id="@id/cons_et_input" android:background="@drawable/edittext_style" android:nextFocusDown="@id/cons_et_input" android:layout_width="220.0dp" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="1.0dp" android:maxLines="2" android:maxLength="400" android:layout_toLeftOf="@id/cons_btn_send" android:layout_toRightOf="@id/cons_iv_emoticon" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:id="@id/cons_toolsbar" android:background="@drawable/toolbar" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/bottom_photo" android:background="@drawable/bottom_photo" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/button_sendfile" android:background="@drawable/bottom_sendfile" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <RelativeLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:id="@id/bottom_news" android:background="@drawable/news" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textColor="@color/msn_black" android:gravity="center" android:id="@id/sessionNumber_con" android:background="@drawable/sessionnumber" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_alignParentTop="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/bottom_history" android:background="@drawable/bottom_history" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/bottom_back" android:background="@drawable/bottom_back" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/cons_title" android:background="@drawable/title" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/cons_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/status_online" android:layout_centerVertical="true" />
+        <TextView android:textColor="@color/msn_black" android:id="@id/cons_tv_dispaly" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:singleLine="true" android:layout_toRightOf="@id/cons_status" android:layout_centerVertical="true" />
+        <ImageButton android:id="@id/cons_btn_close" android:background="@drawable/session_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:id="@id/ad_linear" android:background="@drawable/ad" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/cons_title">
+        <TextView android:textColor="@color/adtext_color" android:id="@id/chatRoom_ad" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="7.0dp" />
+    </LinearLayout>
+    <ListView android:id="@id/dialogue_list" android:visibility="visible" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginRight="7.0dp" android:listSelector="@color/msn_transparent" android:transcriptMode="alwaysScroll" android:cacheColorHint="@color/msn_transparent" android:layout_above="@id/cons_sessionbar" android:layout_below="@id/ad_linear" android:fastScrollEnabled="true" />
+    <RelativeLayout android:id="@id/NightCover_conversation" android:background="#55000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/toEraseNotify_in_conversation" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/notify_toast_in_conversation" android:background="@drawable/rectangle_textview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="50.0dp" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/alert_icon_in_conversation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:src="@drawable/error_icon" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/notify_errorInfo_in_conversation" android:background="#ff232323" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Notification Here Test length" android:layout_toRightOf="@id/alert_icon_in_conversation" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</github.redsonbr140.msnmessenger.ui.view.ResizeLayout>

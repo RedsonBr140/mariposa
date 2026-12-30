@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@+id/no_typing_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/lock_no_typing" />
+        <CheckBox android:id="@+id/no_typing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+    </RelativeLayout>
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+    <LinearLayout android:id="@+id/lock_row" android:orientation="vertical" android:focusable="true" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/msn_black" android:id="@+id/lock_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lock_setting" />
+        <TextView android:textColor="@color/msn_black" android:textSize="12.0sp" android:id="@+id/lock_state" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/rost_bg" android:background="@color/msn_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:id="@id/up" android:background="@drawable/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <TextView android:layout_gravity="center" android:id="@id/TextView01" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/layout_add_email" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_below="@id/up" style="@style/sides19">
+            <EditText android:textSize="14.0sp" android:id="@id/account_edit" android:background="@drawable/edittext_style" android:focusable="true" android:nextFocusDown="@id/show_domain" android:layout_width="157.0dp" android:layout_height="48.0dp" android:singleLine="true" />
+            <Button android:singleLine="true" android:textSize="13.0sp" android:gravity="left|center" android:id="@id/show_domain" android:background="@drawable/edittext_style" android:focusable="true" android:nextFocusUp="@id/account_edit" android:nextFocusDown="@id/add_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/domain_hot" android:drawableRight="@drawable/down_arrow" android:layout_alignParentRight="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <RelativeLayout android:background="@drawable/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageButton android:id="@id/add_button" android:background="@drawable/add" android:focusable="true" android:nextFocusUp="@id/show_domain" android:nextFocusDown="@id/back_button" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                    <ImageButton android:id="@id/back_button" android:background="@drawable/bottom_back" android:focusable="true" android:nextFocusUp="@id/add_button" android:nextFocusDown="@id/account_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="left" android:orientation="horizontal" android:id="@id/updateView" android:background="@drawable/u74" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/bottom">
+            <ProgressBar android:id="@id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="10.0dp" style="?android:attr/progressBarStyleSmallTitle" />
+            <TextView android:textColor="@android:color/white" android:id="@id/progresstext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="8.0dp" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/NightCover_addRoster" android:background="#55000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/toEraseNotify_in_roster" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/notify_toast_in_roster" android:background="@drawable/rectangle_textview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="50.0dp" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/alert_icon_in_roster" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:src="@drawable/error_icon" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/notify_errorInfo_in_roster" android:background="#ff232323" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Notification Here Test length" android:layout_toRightOf="@id/alert_icon_in_roster" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

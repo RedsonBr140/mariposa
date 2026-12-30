@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SurfaceView android:id="@id/camera_new_surfaceView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <Button android:id="@id/camera_photo_start" android:background="@drawable/ic_menu_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/camera_new_linear" android:background="@drawable/di" android:visibility="gone" android:layout_width="42.0dp" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <Button android:id="@id/camera_new_cancel" android:background="@drawable/bottom_photo_back" android:layout_width="32.0dp" android:layout_height="65.0dp" android:layout_margin="5.0dp" android:text="  " android:layout_weight="1.0" android:layout_centerVertical="true" />
+        <Button android:id="@id/camera_new_again" android:background="@drawable/bottom_photo_again" android:layout_width="32.0dp" android:layout_height="65.0dp" android:layout_margin="5.0dp" android:text="  " android:layout_weight="1.0" android:layout_alignParentBottom="true" />
+        <Button android:id="@id/camera_new_complete" android:background="@drawable/bottom_photo_ok" android:layout_width="32.0dp" android:layout_height="65.0dp" android:layout_margin="5.0dp" android:text="  " android:layout_weight="1.0" android:layout_alignParentTop="true" />
+    </LinearLayout>
+</RelativeLayout>

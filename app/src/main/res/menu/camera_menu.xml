@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/camera_complete" android:title="@string/camera_complete" />
+    <item android:id="@id/camera_cancel" android:title="@string/camera_cancel" />
+    <item android:id="@id/camera_re" android:title="@string/camera_re" />
+</menu>

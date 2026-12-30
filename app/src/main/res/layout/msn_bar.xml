@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/webview_bg" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/msn_bar_liner_foot" android:background="@drawable/title" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:layout_gravity="center_vertical" android:id="@id/icon_retreat" android:background="@drawable/retreat_style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" />
+        <Button android:id="@id/icon_advance" android:background="@drawable/advance_style" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/msn_center_vertical" />
+        <Button android:id="@id/icon_cancel" android:background="@drawable/cancel_style" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/msn_center_vertical" />
+        <Button android:id="@id/icon_refresh" android:background="@drawable/refresh_style" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/msn_center_vertical" />
+        <Button android:id="@id/icon_home" android:background="@drawable/home_style" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/msn_center_vertical" />
+        <Button android:id="@id/icon_markpage" android:background="@drawable/mark_style" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/msn_center_vertical" />
+    </LinearLayout>
+    <WebView android:id="@id/wv" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_below="@id/msn_bar_liner_foot">
+        <requestFocus />
+    </WebView>
+    <LinearLayout android:id="@id/download_bar" android:background="@drawable/u74" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/downloadFrame" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="80.0dp" android:layout_marginTop="5.0dp" />
+        <TextView android:textColor="@color/msn_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="8.0dp" android:text="@string/layout_loading" />
+    </LinearLayout>
+</RelativeLayout>

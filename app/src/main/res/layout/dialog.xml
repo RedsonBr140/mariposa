@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/widget28" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/widget47" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/proBar" android:layout_width="230.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" style="?android:attr/progressBarStyleHorizontal" />
+        <Button android:id="@id/Button04" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/start" android:layout_below="@id/proBar" android:layout_alignLeft="@id/proBar" />
+        <Button android:id="@id/Button03" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/end" android:layout_below="@id/proBar" android:layout_centerHorizontal="true" />
+        <Button android:id="@id/Button02" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/cancel" android:layout_below="@id/proBar" android:layout_alignRight="@id/proBar" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cmd_unknown">There is no /%1$s command. Type /help for the list, or //%1$s to send it as text.</string>
+    <string name="cmd_needs_text">/%1$s needs a text after it.</string>
+    <string name="cmd_takes_no_text">/%1$s goes on its own, without a text. To send this as a message, start with //.</string>
+    <string name="cmd_offline">This contact is offline and cannot receive a nudge.</string>
+    <string name="cmd_status">Your status: %1$s</string>
+    <string name="cmd_name_changed">Your name has been changed.</string>
+    <string name="cmd_psm_changed">Your personal message has been changed.</string>
+    <string name="cmd_not_contact">This person is not in your contact list.</string>
+    <string name="cmd_blocked">This contact is already blocked.</string>
+    <string name="cmd_not_blocked">This contact is not blocked.</string>
+    <string name="cmd_help">/nudge: send a nudge\n/me text: say what you are doing\n/online /busy /away /invisible: change your status\n/brb /lunch /call: be right back, out to lunch, on the phone\n/name text: change your name\n/psm text: change your personal message\n/noicon text: without emoticons\n/text text: exactly as typed, codes such as [b] stay text\n/all text: send to every open chat, after asking\n/clear: empty this chat (the history stays)\n/block /unblock: this contact\n/close: close this chat\n/signout: sign out\n/find text: search this chat\n/lock: lock the app\n//text: send a text that starts with /\n(!T) (!D) (!N) (!M) (!PSM) (!NP) (!MYPSM) in a message: the time, the date, the contact\'s name, e-mail and personal message, your name and personal message</string>
+    <string name="auto_reply">Automatic reply when away or busy</string>
+    <string name="auto_reply_text">Reply text (tap to change)</string>
+    <string name="auto_reply_default">I\u0027m away right now, I\u0027ll answer when I\u0027m back.</string>
+    <string name="auto_reply_sent">Automatic reply: %1$s</string>
+</resources>

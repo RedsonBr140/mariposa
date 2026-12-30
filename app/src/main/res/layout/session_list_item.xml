@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/session_relativelayouttop" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/session_relativelayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ses_iv_icon" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/linkman_top" />
+        <ImageView android:id="@id/ses_iv_image" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="7.0dp" android:layout_marginTop="6.0dp" />
+        <ImageView android:id="@id/session_block" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/blocked_contacts" android:layout_centerVertical="true" style="@style/sides6060" />
+    </RelativeLayout>
+    <TextView android:id="@id/ses_tv_nickname" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_toRightOf="@id/session_relativelayout" style="@style/content_th_singlg" />
+    <TextView android:id="@id/ses_tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentRight="true" style="@style/contact_child_autograph" />
+    <TextView android:id="@id/ses_tv_autograph" android:paddingTop="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toRightOf="@id/session_relativelayout" android:layout_below="@id/ses_tv_nickname" style="@style/contact_child_autograph" />
+    <TextView android:textSize="15.0sp" android:id="@id/sina_notice" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/weibo_assist_title" android:layout_toRightOf="@id/session_relativelayout" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/session_new" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/new_messages" android:layout_below="@id/ses_tv_time" android:layout_alignParentRight="true" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/bookmark_title" android:background="@color/msn_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/logintitle" android:background="@drawable/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+        <ImageView android:background="@drawable/browser_bookmark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/layout_bookmarks" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" style="@style/content_size_twenty" />
+        <Button android:id="@id/backtobrowser" android:background="@drawable/bk_return_style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ListView android:id="@id/bookmark_list" android:background="@android:color/white" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:cacheColorHint="@android:color/white" android:divider="@android:color/white" android:dividerHeight="1.0dp" />
+</LinearLayout>

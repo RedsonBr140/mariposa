@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="web_error_title">无法显示该页面</string>
+    <string name="web_error_certificate">无法验证该网站的安全证书，因此没有打开页面。请检查手机的日期和时间是否正确。</string>
+    <string name="web_error_not_set">此标签没有设置页面。</string>
+    <string name="web_no_app">手机上没有可以打开此链接的应用程序。</string>
+
+    <string name="update_no_source">此版本没有设置更新来源，无法检查更新。</string>
+    <string name="update_checking">正在检查更新…</string>
+    <string name="update_check_failed">无法检查更新，请稍后再试。</string>
+    <string name="update_found">检测到新版本%s，是否升级？</string>
+    <string name="update_downloading">正在下载新版本…</string>
+    <string name="update_download_failed">新版本下载失败，请稍后再试。</string>
+    <string name="update_damaged">下载的文件与发布的文件不一致，已删除。</string>
+    <string name="update_no_installer">无法打开安装程序。</string>
+
+    <string name="online_register_title">创建您的 CrossTalk 帐号</string>
+    <string name="online_register_address">邮箱地址(需要通过邮件确认)</string>
+    <string name="online_register_wrong_address">邮箱地址(此地址无效)</string>
+    <string name="online_register_length">邮箱地址的长度应该3-64位</string>
+    <string name="online_register_password_note">帐号在 crosstalk.im 网站上创建。点击注册按钮将在浏览器中打开该网站，请在那里设置密码。请勿使用其他网站的密码。</string>
+    <string name="online_register_open">将在浏览器中打开官方注册页面。您的邮箱地址会被复制，可以在页面中粘贴。确认帐号后，请返回这里登录。</string>
+    <string name="online_register_terms">CrossTalk 是独立的服务，有自己的使用条款。请在以下网址阅读：\n\n%s</string>
+    <string name="online_register_read">阅读</string>
+
+    <string name="weibo_not_configured">此版本没有设置新浪微博：缺少微博应用的 App Key。</string>
+    <string name="weibo_link_failed">微博绑定失败，请重试。</string>
+    <string name="weibo_no_implicit">微博不允许此应用在手机上绑定帐号。</string>
+    <string name="weibo_link_again">微博绑定已失效。请关闭微博助手后重新打开并绑定。</string>
+    <string name="weibo_refused">微博拒绝发布：%1$s (%2$d)</string>
+    <string name="weibo_bad_picture">无法读取此图片。</string>
+    <string name="weibo_restrict_with_link">不能超过%d个字，因为微博中会附加一个链接</string>
+</resources>

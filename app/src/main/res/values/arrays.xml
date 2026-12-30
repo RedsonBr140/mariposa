@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="login_address_option">
+        <item>hotmail.com</item>
+        <item>msn.com</item>
+        <item>live.com</item>
+        <item>msn.cn</item>
+        <item>live.cn</item>
+        <item>Other email addresses</item>
+    </string-array>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/register_lightblue" android:id="@id/page_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="160.0dp" android:text="@string/layout_me" android:singleLine="true" />
+    <TextView android:textColor="@color/register_lightblue" android:id="@id/page_colon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" : " android:layout_toRightOf="@id/page_name" />
+    <TextView android:textSize="11.0sp" android:id="@id/page_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/contact_child_autograph" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/register_lightblue" android:id="@id/page_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/page_colon" />
+</RelativeLayout>

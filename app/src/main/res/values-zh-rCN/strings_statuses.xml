@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="statuses_manage">个性化状态</string>
+    <string name="statuses_turn_off">关闭</string>
+    <string name="statuses_new">新建状态</string>
+    <string name="statuses_edit">编辑状态</string>
+    <string name="statuses_delete">删除</string>
+    <string name="statuses_delete_question">删除状态“%1$s”？</string>
+    <string name="statuses_name">名称：</string>
+    <string name="statuses_shows_as">显示为：</string>
+    <string name="statuses_tag">昵称后的标签（可选）：</string>
+    <string name="statuses_message">个人信息（可选）：</string>
+    <string name="statuses_reply">自动回复（可选）：</string>
+    <string name="statuses_duration">自动结束时间：</string>
+    <string name="statuses_no_limit">不限时</string>
+    <string name="statuses_minutes">%1$d 分钟</string>
+    <string name="statuses_hours">%1$d 小时</string>
+    <string name="statuses_lunch">外出就餐</string>
+    <string name="statuses_needs_name">请为状态输入名称。</string>
+    <string name="statuses_not_connected">连接后才能使用个性化状态。</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nickname_set">Set nickname</string>
+    <string name="nickname_label">Nickname for %1$s:</string>
+    <string name="nickname_hint">Only you see this nickname. Leave it empty to show the contact\'s own name.</string>
+    <string name="nickname_own_name">Own name:</string>
+</resources>

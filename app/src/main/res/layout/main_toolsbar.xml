@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/toolbar" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/bottom_1_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/bottombar_1_1_unselected" android:layout_weight="1.0" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/main_toolbar_session" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/bottom_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/bottombar_2_unselected" android:layout_centerHorizontal="true" />
+        <TextView android:textColor="@color/msn_black" android:gravity="center" android:id="@id/sessionNumber" android:background="@drawable/sessionnumber" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="55.0dp" android:layout_alignParentTop="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/bottom_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/bottombar_3_unselected" android:layout_weight="1.0" android:layout_centerHorizontal="true" />
+</LinearLayout>

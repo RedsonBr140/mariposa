@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="statuses_manage">個人化狀態</string>
+    <string name="statuses_turn_off">關閉</string>
+    <string name="statuses_new">新增狀態</string>
+    <string name="statuses_edit">編輯狀態</string>
+    <string name="statuses_delete">刪除</string>
+    <string name="statuses_delete_question">刪除狀態「%1$s」？</string>
+    <string name="statuses_name">名稱：</string>
+    <string name="statuses_shows_as">顯示為：</string>
+    <string name="statuses_tag">暱稱後的標籤（選填）：</string>
+    <string name="statuses_message">個人訊息（選填）：</string>
+    <string name="statuses_reply">自動回覆（選填）：</string>
+    <string name="statuses_duration">自動結束時間：</string>
+    <string name="statuses_no_limit">不限時</string>
+    <string name="statuses_minutes">%1$d 分鐘</string>
+    <string name="statuses_hours">%1$d 小時</string>
+    <string name="statuses_lunch">外出用餐</string>
+    <string name="statuses_needs_name">請為狀態輸入名稱。</string>
+    <string name="statuses_not_connected">連線後才能使用個人化狀態。</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/setting_bg" android:background="@drawable/background" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:gravity="center" android:id="@id/setting_title_bar" android:background="@drawable/title" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:layout_gravity="center" android:id="@id/settings_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="@string/settings" style="@style/content_sixteen" />
+        </RelativeLayout>
+        <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/setting_bubble" android:background="@drawable/reg_translucent" android:layout_width="match_parent" android:layout_gravity="top" android:layout_height="wrap_content" style="@style/sides">
+            <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@id/settings_update_icon_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/update_icon" />
+                    <CheckBox android:id="@id/settings_update_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                </RelativeLayout>
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+                <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@id/settings_update_profile_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/update_profile" />
+                    <CheckBox android:id="@id/settings_update_profile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                </RelativeLayout>
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+                <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@id/only_online_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/only_online" />
+                    <CheckBox android:id="@id/only_online" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+                    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@id/upline_ringing_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/upline_ringing" />
+                        <CheckBox android:id="@id/upline_ringing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                    </RelativeLayout>
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+                    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@id/news_ringning_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/news_ringing" />
+                        <CheckBox android:id="@id/news_ringing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                    </RelativeLayout>
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+                    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@id/nightmode_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/nightmode" />
+                        <CheckBox android:id="@id/nightmode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                    </RelativeLayout>
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/divide" />
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_marginRight="72.0dp" android:textColor="@color/msn_black" android:id="@+id/auto_reply_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/auto_reply" />
+                        <CheckBox android:id="@+id/auto_reply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/MyCheckBox" />
+                    </RelativeLayout>
+                    <LinearLayout android:id="@+id/auto_reply_row" android:orientation="vertical" android:focusable="true" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textColor="@color/msn_black" android:id="@+id/auto_reply_text_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auto_reply_text" />
+                        <TextView android:textColor="@color/msn_black" android:textSize="12.0sp" android:id="@+id/auto_reply_message" android:maxLines="2" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <include layout="@layout/settings_privacy" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        </ScrollView>
+        <LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:background="@drawable/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                    <ImageButton android:id="@id/settings_btn_back" android:background="@drawable/bottom_back" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/nightcover_setting" android:background="#55000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

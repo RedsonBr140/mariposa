@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/login_titlebar" android:background="@drawable/login_title" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/text_login" android:layout_centerInParent="true" />
+        <LinearLayout android:id="@id/login_decro_bar" android:background="#ff2a2a2a" android:visibility="gone" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/linearLayout1" android:background="@drawable/loadingbg1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:src="@drawable/icon_hide" />
+            <ImageView android:gravity="center" android:id="@id/login_icon" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="17.0dp" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/LinearLayout01" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/sides19">
+            <TextView android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/account_view" android:paddingLeft="5.0dp" android:paddingTop="9.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/account_name" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/LinearLayout02" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="center" android:id="@id/account_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <AutoCompleteTextView android:textSize="14.0sp" android:id="@id/account_edit" android:background="@drawable/edittext_style" android:layout_width="140.0dp" android:layout_height="48.0dp" android:hint="@string/account_edit_hint" android:singleLine="true" android:capitalize="none" android:drawableRight="@drawable/down_arrow" android:completionThreshold="1" android:imeOptions="actionNext" />
+                </RelativeLayout>
+                <Button android:gravity="left|center" android:id="@id/show_domain" android:background="@drawable/edittext_style" android:nextFocusLeft="@id/account_edit" android:nextFocusUp="@id/account_edit" android:nextFocusDown="@id/password_edit" android:layout_width="match_parent" android:layout_height="48.0dp" android:hint="@string/domain_hot" android:drawableRight="@drawable/down_arrow" android:layout_alignParentRight="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textColor="@color/msn_black" android:id="@id/password_view" android:paddingTop="9.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/layout_password" style="@style/sides19" />
+        <EditText android:textSize="14.0sp" android:layout_gravity="right" android:id="@id/password_edit" android:background="@drawable/edittext_style" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="19.0dp" android:layout_marginRight="19.0dp" android:hint="@string/password_edit_hint" android:password="true" android:singleLine="true" android:maxLength="16" android:capitalize="none" />
+        <RelativeLayout android:orientation="horizontal" android:paddingTop="9.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/sides19">
+            <Button android:textSize="14.0sp" android:id="@id/BtnRegister" android:background="@drawable/btn2_style" android:nextFocusRight="@id/BtnLogin" android:nextFocusUp="@id/password_edit" android:nextFocusDown="@id/login_remember" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/register_bn" />
+            <Button android:textSize="14.0sp" android:id="@id/BtnLogin" android:background="@drawable/btn2_style" android:nextFocusLeft="@id/BtnRegister" android:nextFocusUp="@id/password_edit" android:nextFocusDown="@id/auto_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_bottom_1" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="horizontal" android:paddingLeft="19.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <CheckBox android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/login_remember" android:paddingLeft="@dimen/checkbox_text" android:nextFocusRight="@id/auto_login" android:nextFocusUp="@id/BtnRegister" android:nextFocusDown="@id/login_quite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_style" android:text="@string/opt_remember" />
+            <CheckBox android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/auto_login" android:paddingLeft="@dimen/checkbox_text" android:paddingRight="19.0dp" android:nextFocusLeft="@id/login_remember" android:nextFocusUp="@id/BtnLogin" android:nextFocusDown="@id/login_visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_style" android:text="@string/opt_autoLogin" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="horizontal" android:paddingLeft="19.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <CheckBox android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/login_visible" android:paddingLeft="@dimen/checkbox_text" android:nextFocusRight="@id/login_visible" android:nextFocusUp="@id/login_remember" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_style" android:text="@string/opt_hideLogin" />
+            <CheckBox android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/login_quite" android:paddingLeft="@dimen/checkbox_text" android:paddingRight="19.0dp" android:nextFocusLeft="@id/login_quite" android:nextFocusUp="@id/auto_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_style" android:text="@string/opt_silent" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

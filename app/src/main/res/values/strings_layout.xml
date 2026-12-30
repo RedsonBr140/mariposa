@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts the original layouts had only in Simplified Chinese. -->
+<resources>
+    <string name="layout_message">Personal message:</string>
+    <string name="layout_email">E-mail:</string>
+    <string name="layout_bookmarks">Bookmarks</string>
+    <string name="layout_delete">Delete contact</string>
+    <string name="layout_block">Block contact</string>
+    <string name="layout_block_messages">Also block this contact</string>
+    <string name="layout_send">Send</string>
+    <string name="layout_password">Password:</string>
+    <string name="layout_chat">Start a chat</string>
+    <string name="layout_history">Chat history</string>
+    <string name="layout_me">Me</string>
+    <string name="layout_online">Available</string>
+    <string name="layout_view">View</string>
+    <string name="layout_loading">Loading page…</string>
+    <string name="layout_code">Loading code</string>
+    <string name="layout_register">Register</string>
+    <string name="layout_sign_in">Sign in</string>
+    <string name="layout_ok">OK</string>
+    <string name="layout_new_version">A new version is available</string>
+    <string name="layout_add_email">Enter an e-mail address to add</string>
+    <string name="layout_your_message">Personal message others will see:</string>
+    <string name="layout_your_name">Name others will see:</string>
+</resources>

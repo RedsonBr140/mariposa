@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The original asked for the Weibo password here. Weibo now only accepts it on its own page, shown in the same dialog. -->
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/weibo_login_title_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/weibo_login_title_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:src="@drawable/sina_icon_logo" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="20.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/weibo_login_title" android:layout_toRightOf="@id/weibo_login_title_img" android:layout_centerVertical="true" />
+        <ImageButton android:id="@id/weibo_login_close" android:background="@drawable/session_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <WebView android:id="@+id/weibo_login_page" android:layout_width="match_parent" android:layout_height="340.0dp" android:layout_below="@id/weibo_login_title_bar" />
+    <ProgressBar android:id="@+id/weibo_login_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="150.0dp" android:layout_below="@id/weibo_login_title_bar" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="16.0sp" android:id="@+id/weibo_login_message" android:padding="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/weibo_login_title_bar" />
+</RelativeLayout>
