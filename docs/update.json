@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "0.9-beta",
+  "notes": "First beta. Chats, nudges, files, voice clips, pictures, groups and history, with the look of MSN China 7.1 and ten features from Messenger Plus!. Saved passwords are now encrypted on Android 4.3 and newer.",
+  "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9-beta/mariposa-0.9-beta.apk",
+  "sha256": "26c64c8f78ee57ce33e51cce24172d9951bd1ff09a87fe4203528d643e7083f1"
+}
