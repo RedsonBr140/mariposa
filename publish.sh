@@ -15,8 +15,7 @@ done
 # What release.sh wrote in the tag.
 git fetch -q --force origin "refs/tags/$TAG:refs/tags/$TAG"
 NOTES="$(git tag -l --format='%(contents:subject)%0a%(contents:body)' "$TAG")"; NOTES="${NOTES%"${NOTES##*[![:space:]]}"}"
-PRE=; [[ $NAME != *-* ]] || PRE=--prerelease
-gh release create "$TAG" "build/$NEW_APK" "build/$OLD_APK" --repo "$REPO" --title "Mariposa $NAME" --verify-tag $PRE --notes "$NOTES
+gh release create "$TAG" "build/$NEW_APK" "build/$OLD_APK" --repo "$REPO" --title "Mariposa $NAME" --verify-tag --latest --notes "$NOTES
 
 - **Android 5 and newer:** \`$NEW_APK\`
 - **Android 2.3 to 4.4:** \`$OLD_APK\`"
