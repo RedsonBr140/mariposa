@@ -89,7 +89,7 @@ Everything is still there, but shown only when `weibo.app_key` is set.
 
 ## Releases and updates
 
-`update.url` is `docs/update.json`, served by GitHub Pages; the package is a file of the GitHub release. To publish: raise `versionCode` and
+`update.url` is `docs/update.json`, served by GitHub Pages or, if that does not answer, straight from the repository; the package is a file of the GitHub release. To publish: raise `versionCode` and
 `versionName` in the manifest, commit, and run `./release.sh "What is new"`. Android itself refuses a package signed with another key, so
 `keystore/` must never be lost, and never be published.
 

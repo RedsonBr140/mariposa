@@ -44,7 +44,7 @@ public final class Http {
 
     /** Fails when the answer is larger than maxBytes. */
     public static Response get(Context context, String url, int maxBytes) throws IOException {
-        HttpURLConnection c = connect(context, url);
+        HttpURLConnection c = connect(context, url, true);
         try { return read(c, maxBytes); } finally { c.disconnect(); }
     }
 
@@ -64,7 +64,8 @@ public final class Http {
 
     /** Copies the answer to out; `total` is -1 in progress calls when the server does not say. */
     public static void download(Context context, String url, OutputStream out, long maxBytes, Progress progress) throws IOException {
-        HttpURLConnection c = connect(context, url);
+        // The Android 2.3 emulator loses bytes at the end of a long answer after which the server closes the connection.
+        HttpURLConnection c = connect(context, url, false);
         try {
             if (c.getResponseCode() != 200) throw new IOException("HTTP " + c.getResponseCode());
             copy(c.getInputStream(), out, maxBytes, c.getContentLength(), progress);
@@ -72,10 +73,11 @@ public final class Http {
     }
 
     /** Opens a GET request, following redirects to https addresses only. */
-    private static HttpURLConnection connect(Context context, String address) throws IOException {
+    private static HttpURLConnection connect(Context context, String address, boolean serverCloses) throws IOException {
         URL url = new URL(address);
         for (int i = 0; i <= MAX_REDIRECTS; i++) {
             HttpURLConnection c = prepare(context, url);
+            if (!serverCloses) c.setRequestProperty("Connection", "keep-alive");
             boolean keep = false;
             try {
                 int status = c.getResponseCode();

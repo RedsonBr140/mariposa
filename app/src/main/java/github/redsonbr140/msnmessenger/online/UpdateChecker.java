@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.app.ProgressDialog;
 import android.content.Context;
 import android.content.Intent;
+import android.util.Log;
 
 import github.redsonbr140.msnmessenger.R;
 import github.redsonbr140.msnmessenger.ui.BaseActivity;
@@ -12,7 +13,7 @@ import github.redsonbr140.msnmessenger.ui.view.MsnDialog;
 
 import java.io.IOException;
 
-/** Looks for a newer version at update.url. Nothing is downloaded before the user agrees. */
+/** Looks for a newer version at the addresses in update.url, taking the first that answers. Nothing is downloaded before the user agrees. */
 public final class UpdateChecker {
     private static final int MAX_ANSWER = 64 * 1024;
 
@@ -42,11 +43,20 @@ public final class UpdateChecker {
         });
     }
 
-    private static Update fetch(Context context, String url) throws Exception {
+    private static Update fetch(Context context, String urls) throws Exception {
         Update.clean(context);
-        Http.Response r = Http.get(context, url, MAX_ANSWER);
-        if (!r.ok()) throw new IOException("HTTP " + r.status);
-        return new Update(r.text());
+        Exception failure = null;
+        for (String url : urls.split(" +")) {
+            try {
+                Http.Response r = Http.get(context, url, MAX_ANSWER);
+                if (r.ok()) return new Update(r.text());
+                failure = new IOException("HTTP " + r.status);
+            } catch (Exception e) {
+                failure = e;
+            }
+            Log.w("UpdateChecker", "No answer from " + url, failure);
+        }
+        throw failure;
     }
 
     private static int installedVersion(Context context) {

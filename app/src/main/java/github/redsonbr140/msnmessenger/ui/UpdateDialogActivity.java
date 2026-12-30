@@ -4,6 +4,7 @@ import android.app.ProgressDialog;
 import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.view.Window;
 import android.widget.Button;
@@ -90,6 +91,7 @@ public class UpdateDialogActivity extends BaseActivity {
         }, (nothing, error) -> {
             bar.dismiss();
             if (stop.get()) return;
+            if (error != null) Log.w("Update", "Download failed", error);
             if (error instanceof Update.Damaged) say(R.string.update_damaged);
             else if (error != null) say(R.string.update_download_failed);
             else if (visible) install();
