@@ -6,6 +6,7 @@ import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.os.Handler;
 import android.text.Html;
+import android.util.DisplayMetrics;
 import android.util.Log;
 import android.view.View;
 import android.widget.ImageView;
@@ -80,6 +81,8 @@ public final class AdBanner {
         o.inSampleSize = 1;
         while (Math.max(o.outWidth, o.outHeight) / o.inSampleSize > MAX_WIDTH) o.inSampleSize *= 2;
         o.inJustDecodeBounds = false;
-        return BitmapFactory.decodeByteArray(data, 0, data.length, o);
+        Bitmap b = BitmapFactory.decodeByteArray(data, 0, data.length, o);
+        if (b != null) b.setDensity(DisplayMetrics.DENSITY_MEDIUM);   // made for computer screens: the same size on any phone
+        return b;
     }
 }
