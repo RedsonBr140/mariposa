@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "0.9.1-beta",
-  "notes": "There are now two packages: one for Android 5 and newer, which installs normally on Android 14 and later, and one for Android 2.3 to 4.4. The application asks for camera, microphone, storage and notifications when it needs them.",
-  "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9.1-beta/mariposa-0.9.1-beta-android-2.3-to-4.4.apk",
-  "sha256": "901d6dcde08b2c5a4b37a87257f54a8233c1bd8db3bd08e455b7d35334eb7130",
+  "versionCode": 5,
+  "versionName": "0.9.2-beta",
+  "notes": "Fits square screens and foldables: nothing is stretched any more, and the Sign in button is always within reach. The camera shows its picture in the right shape, and the banner has its proper size on sharp screens.",
+  "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9.2-beta/mariposa-0.9.2-beta-android-2.3-to-4.4.apk",
+  "sha256": "e1f5293270b1de44f544e39920de9efc23f71096aaee22cf91a2b798aae5e358",
   "modern": {
     "minSdk": 21,
-    "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9.1-beta/mariposa-0.9.1-beta-android-5-and-newer.apk",
-    "sha256": "159438531e52c4fef252f494e84c36eebb9ab3da7e6a7103d3584e1f0e6edfb0"
+    "apk": "https://github.com/RedsonBr140/mariposa/releases/download/v0.9.2-beta/mariposa-0.9.2-beta-android-5-and-newer.apk",
+    "sha256": "378380756ac1b794d2addc971f60379b605df55c06b8d6d5f9be3eae6cd84d27"
   }
 }
