@@ -10,6 +10,7 @@ import android.view.Surface;
 import android.view.SurfaceHolder;
 import android.view.SurfaceView;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.Toast;
 
 import github.redsonbr140.msnmessenger.R;
@@ -131,7 +132,36 @@ public class ConversationCameraActivity extends BaseActivity implements SurfaceH
         if (focus != null && focus.contains(Camera.Parameters.FOCUS_MODE_AUTO)) p.setFocusMode(Camera.Parameters.FOCUS_MODE_AUTO);
         Camera.Size size = pictureSize(p.getSupportedPictureSizes());
         if (size != null) p.setPictureSize(size.width, size.height);
+        Camera.Size view = previewSize(p.getSupportedPreviewSizes(), size);
+        if (view != null) p.setPreviewSize(view.width, view.height);
         try { camera.setParameters(p); } catch (RuntimeException e) { /* the camera's own defaults will do */ }
+        fit(camera.getParameters().getPreviewSize());
+    }
+
+    /** The largest preview shaped like the photo that is no larger than the screen needs, so that it shows what the photo will. */
+    private Camera.Size previewSize(List<Camera.Size> sizes, Camera.Size photo) {
+        if (sizes == null || photo == null) return null;
+        Camera.Size best = null;
+        double shape = (double) photo.width / photo.height, bestOff = 0;
+        for (Camera.Size s : sizes) {
+            if (s.width > CAPTURE_WIDTH) continue;
+            double off = Math.abs((double) s.width / s.height - shape);
+            if (best == null || off < bestOff - 0.02 || off < bestOff + 0.02 && s.width > best.width) { best = s; bestOff = off; }
+        }
+        return best;
+    }
+
+    /** Gives the viewfinder the shape of the preview, which would otherwise be stretched over the whole screen. */
+    private void fit(Camera.Size preview) {
+        if (preview == null) return;
+        boolean upright = (info.orientation - screenDegrees() + 360) % 180 != 0;
+        int w = upright ? preview.height : preview.width, h = upright ? preview.width : preview.height;
+        View finder = findViewById(R.id.camera_new_surfaceView), room = (View) finder.getParent();
+        double scale = Math.min((double) room.getWidth() / w, (double) room.getHeight() / h);
+        ViewGroup.LayoutParams p = finder.getLayoutParams();
+        p.width = (int) Math.round(w * scale);
+        p.height = (int) Math.round(h * scale);
+        finder.setLayoutParams(p);
     }
 
     /** The size nearest CAPTURE_WIDTH: full resolution would not fit in the heap of an old phone. */

@@ -30,6 +30,7 @@ public class LockActivity extends BaseActivity {
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
         setContentView(R.layout.lock);
+        column(R.id.lock_form);
         password = (EditText) findViewById(R.id.lock_password);
         problem = (TextView) findViewById(R.id.lock_problem);
         password.setOnEditorActionListener((v, action, event) -> { unlock(); return true; });

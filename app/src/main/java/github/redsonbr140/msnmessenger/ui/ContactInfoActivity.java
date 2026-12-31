@@ -46,6 +46,8 @@ public class ContactInfoActivity extends BaseActivity {
         email = getIntent().getStringExtra(EXTRA_EMAIL);
         if (email == null) { finish(); return; }
         setContentView(R.layout.details);
+        column(R.id.profile_bg_email, R.id.profile_bg_profile, R.id.profile_btn_talk, R.id.profile_btn_history, R.id.profile_btn_block,
+                R.id.profile_btn_del);
         MenuButton.attach(this);
         ((TextView) findViewById(R.id.profile_btn_talk)).setText(R.string.shell_start_chat);
         ((TextView) findViewById(R.id.profile_btn_history)).setText(R.string.shell_view_history);

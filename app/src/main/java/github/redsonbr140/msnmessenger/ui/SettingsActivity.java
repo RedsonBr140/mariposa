@@ -27,6 +27,7 @@ public class SettingsActivity extends BaseActivity {
         super.onCreate(state);
         if (isFinishing()) return;
         setContentView(R.layout.settings);
+        column(R.id.setting_bubble);
         ready = true;
         findViewById(R.id.settings_btn_back).setOnClickListener(v -> finish());
         option(R.id.settings_update_icon, Prefs.KEEP_AVATARS, false, on -> { });

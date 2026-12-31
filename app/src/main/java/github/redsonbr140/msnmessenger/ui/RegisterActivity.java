@@ -31,6 +31,7 @@ public class RegisterActivity extends BaseActivity {
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
         setContentView(R.layout.register);
+        column(R.id.main_linearLayout);
         for (int id : new int[] { R.id.register_email, R.id.register_password, R.id.register_confirm_password_title,
                 R.id.register_confirm_password, R.id.register_security_code, R.id.linearLayout2, R.id.defaultUrl })
             findViewById(id).setVisibility(View.GONE);

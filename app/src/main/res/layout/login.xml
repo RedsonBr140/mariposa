@@ -6,7 +6,9 @@
         <LinearLayout android:id="@id/login_decro_bar" android:background="#ff2a2a2a" android:visibility="gone" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_alignParentBottom="true" />
     </RelativeLayout>
     <LinearLayout android:orientation="vertical" android:id="@id/linearLayout1" android:background="@drawable/loadingbg1" android:layout_width="match_parent" android:layout_height="match_parent">
-        <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ScrollView android:scrollbarStyle="outsideOverlay" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@+id/login_form" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@+id/login_picture" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
             <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:src="@drawable/icon_hide" />
             <ImageView android:gravity="center" android:id="@id/login_icon" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="17.0dp" />
         </RelativeLayout>
@@ -33,5 +35,7 @@
             <CheckBox android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/login_visible" android:paddingLeft="@dimen/checkbox_text" android:nextFocusRight="@id/login_visible" android:nextFocusUp="@id/login_remember" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_style" android:text="@string/opt_hideLogin" />
             <CheckBox android:textSize="14.0sp" android:textColor="@color/msn_black" android:id="@id/login_quite" android:paddingLeft="@dimen/checkbox_text" android:paddingRight="19.0dp" android:nextFocusLeft="@id/login_quite" android:nextFocusUp="@id/auto_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_style" android:text="@string/opt_silent" android:layout_alignParentRight="true" />
         </RelativeLayout>
+        </LinearLayout>
+        </ScrollView>
     </LinearLayout>
 </LinearLayout>

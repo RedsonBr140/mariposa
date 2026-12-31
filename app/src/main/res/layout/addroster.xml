@@ -5,7 +5,7 @@
         <LinearLayout android:gravity="center" android:id="@id/up" android:background="@drawable/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
             <TextView android:layout_gravity="center" android:id="@id/TextView01" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/layout_add_email" />
         </LinearLayout>
-        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_below="@id/up" style="@style/sides19">
+        <LinearLayout android:id="@+id/add_form" android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_below="@id/up" style="@style/sides19">
             <EditText android:textSize="14.0sp" android:id="@id/account_edit" android:background="@drawable/edittext_style" android:focusable="true" android:nextFocusDown="@id/show_domain" android:layout_width="157.0dp" android:layout_height="48.0dp" android:singleLine="true" />
             <Button android:singleLine="true" android:textSize="13.0sp" android:gravity="left|center" android:id="@id/show_domain" android:background="@drawable/edittext_style" android:focusable="true" android:nextFocusUp="@id/account_edit" android:nextFocusDown="@id/add_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/domain_hot" android:drawableRight="@drawable/down_arrow" android:layout_alignParentRight="true" />
         </LinearLayout>

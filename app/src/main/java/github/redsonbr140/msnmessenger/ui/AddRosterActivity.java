@@ -37,6 +37,7 @@ public class AddRosterActivity extends BaseActivity {
         super.onCreate(state);
         if (isFinishing()) return;
         setContentView(R.layout.addroster);
+        column(R.id.add_form);
         ((TextView) findViewById(R.id.TextView01)).setText(R.string.shell_add_contact_title);
         account = (EditText) findViewById(R.id.account_edit);
         domain = (Button) findViewById(R.id.show_domain);

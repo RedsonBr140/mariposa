@@ -8,6 +8,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.text.InputFilter;
+import android.util.DisplayMetrics;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.MotionEvent;
@@ -47,6 +48,10 @@ public class LoginActivity extends BaseActivity {
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
         setContentView(R.layout.login);
+        column(R.id.login_form);
+        // On square screens the buttons matter more than the picture.
+        DisplayMetrics screen = getResources().getDisplayMetrics();
+        show(R.id.login_picture, screen.heightPixels >= 400 * screen.density);
         account = (AutoCompleteTextView) findViewById(R.id.account_edit);
         password = (EditText) findViewById(R.id.password_edit);
         domain = (Button) findViewById(R.id.show_domain);

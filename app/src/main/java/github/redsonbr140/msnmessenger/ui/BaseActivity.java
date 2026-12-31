@@ -7,6 +7,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.TextView;
@@ -28,6 +29,8 @@ import java.util.List;
 /** Common behaviour of every screen: access to App, event registration, night mode, notices and session checks. */
 public abstract class BaseActivity extends Activity {
     private static final int PERMISSION = 9000;
+    /** Widest a form gets, in dp. */
+    private static final int COLUMN = 440;
     private static final long NOTICE_TIME = 20 * 1000;
     /** Screens that have a notice strip: its cover, which a tap dismisses, and its text. */
     private static final int[][] NOTICES = {
@@ -194,6 +197,29 @@ public abstract class BaseActivity extends Activity {
 
     protected final void hideKeyboard(View field) {
         ((InputMethodManager) getSystemService(Context.INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(field.getWindowToken(), InputMethodManager.HIDE_NOT_ALWAYS);
+    }
+
+    /**
+     * Keeps these views, which fill the width of the screen, no wider than a form should be: on foldables and
+     * tablets they become a column in the middle. Call after setContentView. Views the layout lacks are skipped.
+     */
+    protected final void column(int... ids) {
+        final int widest = (int) (COLUMN * getResources().getDisplayMetrics().density);
+        for (int id : ids) {
+            final View v = findViewById(id);
+            if (v == null) continue;
+            final ViewGroup.MarginLayoutParams first = (ViewGroup.MarginLayoutParams) v.getLayoutParams();
+            final int left = first.leftMargin, right = first.rightMargin;
+            v.getViewTreeObserver().addOnPreDrawListener(() -> {
+                ViewGroup.MarginLayoutParams p = (ViewGroup.MarginLayoutParams) v.getLayoutParams();
+                int spare = Math.max(0, (((View) v.getParent()).getWidth() - left - right - widest) / 2);
+                if (p.leftMargin == left + spare) return true;
+                p.leftMargin = left + spare;
+                p.rightMargin = right + spare;
+                v.setLayoutParams(p);
+                return false;   // laid out again before anything is drawn
+            });
+        }
     }
 
     // Shorthands for applyNightMode.
